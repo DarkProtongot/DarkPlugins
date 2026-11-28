@@ -1,15 +1,24 @@
 {
-  "schema": 1,
-  "updated": "2026-11-09",
-  "plugins": [
-    {
-      "id": "dialog-qol",
-      "name": "dialog-qol-1.0.0.jar",
-      "version": "1.0.0",
-      "sha256": "42940dbf937aa1a2819cf653d589c13caae02b284491e3bda2cd93eb9230ba5d",
-      "size": 11412,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/dialog-qol-1.0.0.jar",
-      "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro."
-    }
-  ]
+    "schema": 1,
+    "updated": "2026-11-09",
+    "plugins": [
+        {
+            "id": "dialog-qol",
+            "name": "dialog-qol-1.0.0.jar",
+            "version": "1.0.0",
+            "sha256": "42940dbf937aa1a2819cf653d589c13caae02b284491e3bda2cd93eb9230ba5d",
+            "size": 11412,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/dialog-qol-1.0.0.jar",
+            "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro."
+        },
+        {
+            "id": "efficientwalker",
+            "name": "efficientwalker-1.35.151.jar",
+            "version": "1.35.151",
+            "sha256": "8276e0069a6f1f0f5a43c4773c517dc7dec0d36467486f0869d223f5e1679161",
+            "size": 1984752,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.151.jar",
+            "description": "EfficientWalker: walker por rutas largas para RuneLite puro (transportes, barcos, quests). Port autonomo, no requiere Microbot."
+        }
+    ]
 }
