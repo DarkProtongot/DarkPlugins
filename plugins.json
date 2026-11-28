@@ -13,21 +13,21 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.163.jar",
-            "version": "1.35.163",
-            "sha256": "e31f3aa6d1c06457aa55d39652f0c4fffb0efe7b1af59e1acfa35800f49196c5",
-            "size": 3656613,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.163.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.163: run y stamina. (1) El orbe de correr ya no se busca por id fijo: se recorre la interfaz de orbes y se reconoce el boton por su accion Toggle Run, asi que tambien funciona con el layout resizable; antes el id fijo era null ahi y el walker nunca activaba correr. (2) El walker vuelve a activar run por si solo cada vez que la energia pasa del 20 por ciento, tambien despues de gastarla. (3) Nuevo ajuste para beber stamina o pocion de energia al bajar del porcentaje configurado (20 por defecto, 0 desactiva), solo si hay una en el inventario. (4) Nuevo interruptor Run while walking. Incluye los arreglos de 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
+            "name": "efficientwalker-1.35.164.jar",
+            "version": "1.35.164",
+            "sha256": "877954e7530fa1c391dbab776db17dd82844ca6834ce5f9009a1c86933bc4bba",
+            "size": 3655625,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.164.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.164: se quita el ajuste Stop other walkers y todo el codigo que paraba el Web Walker de Microbot. Ese ajuste solo tenia sentido en la version Microbot: en RuneLite puro no hay otro walker que parar. Con el fuera, el plugin ya no depende en nada de shortestpath ni llama a Microbot.stopPlugin desde GameTick. Se mantiene 1.35.163: run que se reactiva solo al recuperar energia (orbe encontrado por su accion Toggle Run, funciona en resizable), pocion de stamina o energia al bajar del porcentaje configurado, y el interruptor Run while walking. Incluye 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
         },
         {
             "id": "walkerdiag",
-            "name": "walkerdiag-1.18.jar",
-            "version": "1.18",
-            "sha256": "0e161271a5e6291a3589dc9d2bfddad9c1786000d9dbdd201c1ae1e7fcc51807",
-            "size": 30880,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.18.jar",
-            "description": "Walker Scene Diag para RuneLite puro. No anda al personaje: observa y escribe en el log los defectos de ruta (RUTA-PERDIDA, RE-PLAN, PACOS, SE-ALEJA, VAIVEN, MURO, CORTE-TRANSPORTE, CAMBIO-PLANO, LAG-STUTTER, WALKER-DOBLE) y vuelca los objetos con su id real, acciones de menu y flags de colision alrededor de las costuras que el walker no cruza. Se engancha al EfficientWalker por reflexion (getWalker, getDestination, getStatus). Recompilado a Java 11 y adaptado a la API pura de RuneLite: se quito version= del descriptor y se cambio isActive por isPluginActive."
+            "name": "walkerdiag-1.19.jar",
+            "version": "1.19",
+            "sha256": "5acdb13c896c0c222c534e2a1317a0f168e3151c32e635acc90221b7bd98776a",
+            "size": 32065,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.19.jar",
+            "description": "Walker Scene Diag para RuneLite puro. No anda al personaje: vigila la ruta y escribe todo al log del cliente con prefijo DIAG. 1.19 anade lo que hacia falta para diagnosticar de verdad: cuenta y anota cada clic de andar (DIAG andar-clic) para saber si el walker pide o no, copia los mensajes del juego (DIAG aviso-juego: You can't reach that!, faltan objetos, etc.) y mete en cada linea de defecto la fase y el motivo de fallo del walker (fase=, motivo=, ultimo-aviso=). El resumen final da andar-clics y avisos-juego junto a los defectos por clase. Sigue volcando los objetos con id real, acciones y flags de colision en las costuras que no cruza. Se engancha por reflexion a Efficient Walker."
         }
     ]
 }
