@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "updated": "2026-11-28",
+    "updated": "2026-11-09",
     "plugins": [
         {
             "id": "dialog-qol",
@@ -13,12 +13,21 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.162.jar",
-            "version": "1.35.162",
-            "sha256": "65030db905960583c9aa9f28934fe16ba5e91545e735ba3821184404cbc5e69c",
-            "size": 3684738,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.162.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.162: tres fallos de raiz. (1) El menu ya no lanza ClassCastException: la entrada se crea con createMenuEntry(-1) y se copian los campos, como hace el original, en vez de pasar la clase propia a setMenuEntries (eso lanzaba en cada MenuEntryAdded y dejaba el walker trabado a los pocos tiles). (2) Minimapa: se leen los widgets RESIZABLE (layout actual) y no solo los FIXED, asi que vuelve a clicar el minimapa para recorrer distancias largas en vez de forzar canvas siempre. (3) Raton natural portado del original: curva, overshoot y tiempos humanos en cada desplazamiento, en vez de teletransportar el cursor; los clics dejan de sentirse cortos."
+            "name": "efficientwalker-1.35.163.jar",
+            "version": "1.35.163",
+            "sha256": "e31f3aa6d1c06457aa55d39652f0c4fffb0efe7b1af59e1acfa35800f49196c5",
+            "size": 3656613,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.163.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.163: run y stamina. (1) El orbe de correr ya no se busca por id fijo: se recorre la interfaz de orbes y se reconoce el boton por su accion Toggle Run, asi que tambien funciona con el layout resizable; antes el id fijo era null ahi y el walker nunca activaba correr. (2) El walker vuelve a activar run por si solo cada vez que la energia pasa del 20 por ciento, tambien despues de gastarla. (3) Nuevo ajuste para beber stamina o pocion de energia al bajar del porcentaje configurado (20 por defecto, 0 desactiva), solo si hay una en el inventario. (4) Nuevo interruptor Run while walking. Incluye los arreglos de 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
+        },
+        {
+            "id": "walkerdiag",
+            "name": "walkerdiag-1.18.jar",
+            "version": "1.18",
+            "sha256": "0e161271a5e6291a3589dc9d2bfddad9c1786000d9dbdd201c1ae1e7fcc51807",
+            "size": 30880,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.18.jar",
+            "description": "Walker Scene Diag para RuneLite puro. No anda al personaje: observa y escribe en el log los defectos de ruta (RUTA-PERDIDA, RE-PLAN, PACOS, SE-ALEJA, VAIVEN, MURO, CORTE-TRANSPORTE, CAMBIO-PLANO, LAG-STUTTER, WALKER-DOBLE) y vuelca los objetos con su id real, acciones de menu y flags de colision alrededor de las costuras que el walker no cruza. Se engancha al EfficientWalker por reflexion (getWalker, getDestination, getStatus). Recompilado a Java 11 y adaptado a la API pura de RuneLite: se quito version= del descriptor y se cambio isActive por isPluginActive."
         }
     ]
 }
