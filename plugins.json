@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.161.jar",
-            "version": "1.35.161",
-            "sha256": "b1dc477f35429e1b8ceb923d24ef0aec10f154fd7a0092b37823d95d4111bd5e",
-            "size": 3675332,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.161.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.161: raton real en LOS DOS caminos. Mouse.move/click ya no es un stub ni usa client.menuAction: delega en VirtualMouse, el motor portado de Microbot (InputArbiter/InputLoop/AwtEmitter/PointerState identicos al original). Ahora el clic de canvas tambien tiene press + hold real 55-140 ms + release + MOUSE_CLICKED, y respeta al humano en ambos caminos. La entrada de menu se arma justo antes del press y el plugin reescribe el menu como Microbot, asi que el clic ejecuta la accion del walker. Gestos en hilo propio: no congela el juego."
+            "name": "efficientwalker-1.35.162.jar",
+            "version": "1.35.162",
+            "sha256": "65030db905960583c9aa9f28934fe16ba5e91545e735ba3821184404cbc5e69c",
+            "size": 3684738,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.162.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.162: tres fallos de raiz. (1) El menu ya no lanza ClassCastException: la entrada se crea con createMenuEntry(-1) y se copian los campos, como hace el original, en vez de pasar la clase propia a setMenuEntries (eso lanzaba en cada MenuEntryAdded y dejaba el walker trabado a los pocos tiles). (2) Minimapa: se leen los widgets RESIZABLE (layout actual) y no solo los FIXED, asi que vuelve a clicar el minimapa para recorrer distancias largas en vez de forzar canvas siempre. (3) Raton natural portado del original: curva, overshoot y tiempos humanos en cada desplazamiento, en vez de teletransportar el cursor; los clics dejan de sentirse cortos."
         }
     ]
 }
