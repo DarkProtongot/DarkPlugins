@@ -1,33 +1,33 @@
 {
-    "schema": 1,
-    "updated": "2026-11-28",
-    "plugins": [
-        {
-            "id": "dialog-qol",
-            "name": "dialog-qol-1.0.0.jar",
-            "version": "1.0.0",
-            "sha256": "42940dbf937aa1a2819cf653d589c13caae02b284491e3bda2cd93eb9230ba5d",
-            "size": 11412,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/dialog-qol-1.0.0.jar",
-            "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro."
-        },
-        {
-            "id": "efficientwalker",
-            "name": "efficientwalker-1.35.165.jar",
-            "version": "1.35.165",
-            "sha256": "5a930a8d36a5f88af2b1884cde5e4e3f50a138beb26b48690500c823f6b68dfc",
-            "size": 3656711,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.165.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.165: arregla las canoas. Un cruce en canoa son DOS interfaces: el menu de fabricacion (grupo 416, Log/Dugout/Stable dugout/Waka) y luego el mapa de destinos de la estacion (grupo 952 Dougne, 953 Lumbridge). Antes solo se buscaba el texto Travel to ... dentro del mapa y nunca se leia la fabricacion, asi que toda canoa acababa en blocked reason=canoe-option-unavailable. Ahora se elige la canoa que permite el nivel de Woodcutting (y si esa fila no esta en pantalla, la inmediatamente inferior), se busca el destino por la etiqueta corta que imprime el mapa (The Clock Tower vs Clocktower, Wilderness Pond vs Wilderness) y entre las dos fases se esperan hasta 12 ticks en vez de cancelar la ruta, y durante el hueco en que una interfaz se cierra y la otra aun no ha abierto no se vuelve a clicar la estacion sino que se espera. Se mantiene 1.35.164: fuera el ajuste Stop other walkers; 1.35.163: run automatico y pocion de stamina/energia; 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
-        },
-        {
-            "id": "walkerdiag",
-            "name": "walkerdiag-1.19.jar",
-            "version": "1.19",
-            "sha256": "5acdb13c896c0c222c534e2a1317a0f168e3151c32e635acc90221b7bd98776a",
-            "size": 32065,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.19.jar",
-            "description": "Walker Scene Diag para RuneLite puro. No anda al personaje: vigila la ruta y escribe todo al log del cliente con prefijo DIAG. 1.19 anade lo que hacia falta para diagnosticar de verdad: cuenta y anota cada clic de andar (DIAG andar-clic) para saber si el walker pide o no, copia los mensajes del juego (DIAG aviso-juego: You can't reach that!, faltan objetos, etc.) y mete en cada linea de defecto la fase y el motivo de fallo del walker (fase=, motivo=, ultimo-aviso=). El resumen final da andar-clics y avisos-juego junto a los defectos por clase. Sigue volcando los objetos con id real, acciones y flags de colision en las costuras que no cruza. Se engancha por reflexion a Efficient Walker."
-        }
-    ]
+  "schema": 1,
+  "updated": "2026-11-28",
+  "plugins": [
+    {
+      "id": "dialog-qol",
+      "name": "dialog-qol-1.0.0.jar",
+      "version": "1.0.0",
+      "sha256": "42940dbf937aa1a2819cf653d589c13caae02b284491e3bda2cd93eb9230ba5d",
+      "size": 11412,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/dialog-qol-1.0.0.jar",
+      "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro."
+    },
+    {
+      "id": "efficientwalker",
+      "name": "efficientwalker-1.35.166.jar",
+      "version": "1.35.166",
+      "sha256": "9a7444cf5a3d0890115fd2aa2e1cbc6e9f0237c9ac22b4cb187db584ba8d10b8",
+      "size": 3687334,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.166.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.166: el run y la stamina ahora son los del WebWalker real de Microbot (Rs2Walker), copiados tal cual. El umbral de pocion se calcula por cuenta con mix64(nombre)^installSeed: un 30% cae en banda dura 12-24% y el resto en 35-55%, y el seed se guarda para que tu cuenta dosifique siempre al mismo nivel. Ya no se gasta pocion si quedan menos de 20 tiles, si el buff de stamina sigue activo (varbit 24) o si han pasado menos de 10 s de la ultima dosis; orden stamina -> super energy -> super energy mix -> energy -> energy mix. El run se enciende a partir de energia 1000 (10%), que es el runEnergyThreshold del original, antes eran 2000 (20%) y por eso caminaba de mas. Se mantiene 1.35.165: arregla las canoas. Un cruce en canoa son DOS interfaces: el menu de fabricacion (grupo 416, Log/Dugout/Stable dugout/Waka) y luego el mapa de destinos (grupo 952 Dougne, 953 Lumbridge); se elige la canoa que permite el nivel de Woodcutting, se busca el destino por la etiqueta corta del mapa (The Clock Tower vs Clocktower) y entre las dos fases se esperan hasta 12 ticks en vez de cancelar la ruta. 1.35.163: run automatico y pocion de stamina/energia; 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
+    },
+    {
+      "id": "walkerdiag",
+      "name": "walkerdiag-1.19.jar",
+      "version": "1.19",
+      "sha256": "5acdb13c896c0c222c534e2a1317a0f168e3151c32e635acc90221b7bd98776a",
+      "size": 32065,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.19.jar",
+      "description": "Walker Scene Diag para RuneLite puro. No anda al personaje: vigila la ruta y escribe todo al log del cliente con prefijo DIAG. 1.19 anade lo que hacia falta para diagnosticar de verdad: cuenta y anota cada clic de andar (DIAG andar-clic) para saber si el walker pide o no, copia los mensajes del juego (DIAG aviso-juego: You can't reach that!, faltan objetos, etc.) y mete en cada linea de defecto la fase y el motivo de fallo del walker (fase=, motivo=, ultimo-aviso=). El resumen final da andar-clics y avisos-juego junto a los defectos por clase. Sigue volcando los objetos con id real, acciones y flags de colision en las costuras que no cruza. Se engancha por reflexion a Efficient Walker."
+    }
+  ]
 }
