@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.155.jar",
-            "version": "1.35.155",
-            "sha256": "004257e213866e2b6b94a8b4a3832c040be7b935a089ecda322dc398105d085a",
-            "size": 3654684,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.155.jar",
-            "description": "EfficientWalker: walker por rutas largas para RuneLite puro. fastutil embebido. 1.35.155: corrige Giant's/Giants' Foundry, tolera apostrofes, espera a que se pueble el menu y registra fallos en el log con Debugging."
+            "name": "efficientwalker-1.35.156.jar",
+            "version": "1.35.156",
+            "sha256": "54dc8cbe94a94ebeb47bc7b54b314ed839eaa808e7cb240916b416352d721558",
+            "size": 3654988,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.156.jar",
+            "description": "EfficientWalker: walker por rutas largas para RuneLite puro. fastutil embebido. 1.35.156: minijuegos members-only no se ofrecen en mundo free (el planificador busca otra ruta sola); aborta al instante si aparece el aviso de membresia."
         }
     ]
 }
