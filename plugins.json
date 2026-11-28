@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "updated": "2026-11-09",
+    "updated": "2026-11-28",
     "plugins": [
         {
             "id": "dialog-qol",
@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.160.jar",
-            "version": "1.35.160",
-            "sha256": "53844b8110613a232490403f9ebd04d6a803ee3d0ea6c629a14abd7a6d2c7684",
-            "size": 3675309,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.160.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.160: raton arreglado de verdad. Se porta la capa de entrada del framework Microbot (InputArbiter, PointerState, InputLoop, AwtEmitter, CanvasInputListener, StretchMapper, BotEventGuard, identicos al original). Cede el raton al humano al instante: si mueves el raton en el juego, deja de clicar y sigue el camino; al soltarlo ~1.8 s retoma. Clic con hold real 55-140 ms + MOUSE_CLICKED, como VirtualMouse de Microbot. Los gestos corren en hilo propio, nunca en el hilo del cliente, asi que no congela el juego."
+            "name": "efficientwalker-1.35.161.jar",
+            "version": "1.35.161",
+            "sha256": "b1dc477f35429e1b8ceb923d24ef0aec10f154fd7a0092b37823d95d4111bd5e",
+            "size": 3675332,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.161.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.161: raton real en LOS DOS caminos. Mouse.move/click ya no es un stub ni usa client.menuAction: delega en VirtualMouse, el motor portado de Microbot (InputArbiter/InputLoop/AwtEmitter/PointerState identicos al original). Ahora el clic de canvas tambien tiene press + hold real 55-140 ms + release + MOUSE_CLICKED, y respeta al humano en ambos caminos. La entrada de menu se arma justo antes del press y el plugin reescribe el menu como Microbot, asi que el clic ejecuta la accion del walker. Gestos en hilo propio: no congela el juego."
         }
     ]
 }
