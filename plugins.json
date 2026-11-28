@@ -13,11 +13,11 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.151.jar",
-            "version": "1.35.151",
-            "sha256": "8276e0069a6f1f0f5a43c4773c517dc7dec0d36467486f0869d223f5e1679161",
-            "size": 1984752,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.151.jar",
+            "name": "efficientwalker-1.35.152.jar",
+            "version": "1.35.152",
+            "sha256": "550cdbeba2dda9b85942a36498dc7f0811fb517c0fcdcfe39b49a6f7f3289526",
+            "size": 1996277,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.152.jar",
             "description": "EfficientWalker: walker por rutas largas para RuneLite puro (transportes, barcos, quests). Port autonomo, no requiere Microbot."
         }
     ]
