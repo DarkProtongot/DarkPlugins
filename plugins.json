@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "updated": "2026-11-28",
+    "updated": "2026-11-09",
     "plugins": [
         {
             "id": "dialog-qol",
@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.159.jar",
-            "version": "1.35.159",
-            "sha256": "5dd8acffe2ef89caeaf92d7487cd03237782dc353658ca6b8e09c8a280f48ee4",
-            "size": 3674376,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.159.jar",
-            "description": "EfficientWalker: walker por rutas largas para RuneLite puro 1.13.8. 1.35.159: raton arreglado. Cede el raton al humano (arbitro real, InputArbiter/PointerState/InputLoop/AwtEmitter/CanvasInputListener portados de Microbot) y pulsa con hold real de 55-140 ms en vez de press+release en el mismo ms. Teleports corregidos, hacha por ID, fastutil embebido."
+            "name": "efficientwalker-1.35.160.jar",
+            "version": "1.35.160",
+            "sha256": "53844b8110613a232490403f9ebd04d6a803ee3d0ea6c629a14abd7a6d2c7684",
+            "size": 3675309,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.160.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.160: raton arreglado de verdad. Se porta la capa de entrada del framework Microbot (InputArbiter, PointerState, InputLoop, AwtEmitter, CanvasInputListener, StretchMapper, BotEventGuard, identicos al original). Cede el raton al humano al instante: si mueves el raton en el juego, deja de clicar y sigue el camino; al soltarlo ~1.8 s retoma. Clic con hold real 55-140 ms + MOUSE_CLICKED, como VirtualMouse de Microbot. Los gestos corren en hilo propio, nunca en el hilo del cliente, asi que no congela el juego."
         }
     ]
 }
