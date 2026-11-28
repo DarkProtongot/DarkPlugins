@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.156.jar",
-            "version": "1.35.156",
-            "sha256": "54dc8cbe94a94ebeb47bc7b54b314ed839eaa808e7cb240916b416352d721558",
-            "size": 3654988,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.156.jar",
-            "description": "EfficientWalker: walker por rutas largas para RuneLite puro. fastutil embebido. 1.35.156: minijuegos members-only no se ofrecen en mundo free (el planificador busca otra ruta sola); aborta al instante si aparece el aviso de membresia."
+            "name": "efficientwalker-1.35.158.jar",
+            "version": "1.35.158",
+            "sha256": "278ff884e4b3dd0bc69853d9c280526a7142b6ea7691e5ba85a9ad7311833375",
+            "size": 3655234,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.158.jar",
+            "description": "EfficientWalker: walker por rutas largas para RuneLite puro 1.13.8. 1.35.158: port a API pura; teleports corregidos (availableTeleportsMatch replica filtros de minijuegos/escort; null-guard en bankItem.getNote); hacha por ID; fastutil embebido (jar autocontenido)."
         }
     ]
 }
