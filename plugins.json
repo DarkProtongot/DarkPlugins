@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "updated": "2026-11-09",
+    "updated": "2026-11-28",
     "plugins": [
         {
             "id": "dialog-qol",
@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.164.jar",
-            "version": "1.35.164",
-            "sha256": "877954e7530fa1c391dbab776db17dd82844ca6834ce5f9009a1c86933bc4bba",
-            "size": 3655625,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.164.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.164: se quita el ajuste Stop other walkers y todo el codigo que paraba el Web Walker de Microbot. Ese ajuste solo tenia sentido en la version Microbot: en RuneLite puro no hay otro walker que parar. Con el fuera, el plugin ya no depende en nada de shortestpath ni llama a Microbot.stopPlugin desde GameTick. Se mantiene 1.35.163: run que se reactiva solo al recuperar energia (orbe encontrado por su accion Toggle Run, funciona en resizable), pocion de stamina o energia al bajar del porcentaje configurado, y el interruptor Run while walking. Incluye 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
+            "name": "efficientwalker-1.35.165.jar",
+            "version": "1.35.165",
+            "sha256": "de71656e6e5a0ea8e456a4579d4dde2ad74257ab696bf9ee79a02f51ab0c25b7",
+            "size": 3656663,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.165.jar",
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.165: arregla las canoas. Un cruce en canoa son DOS interfaces: el menu de fabricacion (grupo 416, Log/Dugout/Stable dugout/Waka) y luego el mapa de destinos de la estacion (grupo 952 Dougne, 953 Lumbridge). Antes solo se buscaba el texto Travel to ... dentro del mapa y nunca se leia la fabricacion, asi que toda canoa acababa en blocked reason=canoe-option-unavailable. Ahora se elige la canoa que permite el nivel de Woodcutting (y si esa fila no esta en pantalla, la inmediatamente inferior), se busca el destino por la etiqueta corta que imprime el mapa (The Clock Tower vs Clocktower, Wilderness Pond vs Wilderness) y entre las dos fases se esperan hasta 12 ticks en vez de cancelar la ruta. Se mantiene 1.35.164: fuera el ajuste Stop other walkers; 1.35.163: run automatico y pocion de stamina/energia; 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
         },
         {
             "id": "walkerdiag",
