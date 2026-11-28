@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.154.jar",
-            "version": "1.35.154",
-            "sha256": "d11a73d97b258a085eb7c30f94e5b2ecfc144389680de260d0b30080b25fcc2f",
-            "size": 3654202,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.154.jar",
-            "description": "EfficientWalker: walker por rutas largas para RuneLite puro (transportes, barcos, quests). Port autonomo con fastutil embebido; no requiere Microbot. 1.35.154 corrige Giant's Foundry y registra fallos en el log con Debugging activo."
+            "name": "efficientwalker-1.35.155.jar",
+            "version": "1.35.155",
+            "sha256": "004257e213866e2b6b94a8b4a3832c040be7b935a089ecda322dc398105d085a",
+            "size": 3654684,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.155.jar",
+            "description": "EfficientWalker: walker por rutas largas para RuneLite puro. fastutil embebido. 1.35.155: corrige Giant's/Giants' Foundry, tolera apostrofes, espera a que se pueble el menu y registra fallos en el log con Debugging."
         }
     ]
 }
