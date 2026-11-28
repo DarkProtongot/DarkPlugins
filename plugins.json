@@ -15,10 +15,10 @@
             "id": "efficientwalker",
             "name": "efficientwalker-1.35.165.jar",
             "version": "1.35.165",
-            "sha256": "de71656e6e5a0ea8e456a4579d4dde2ad74257ab696bf9ee79a02f51ab0c25b7",
-            "size": 3656663,
+            "sha256": "5a930a8d36a5f88af2b1884cde5e4e3f50a138beb26b48690500c823f6b68dfc",
+            "size": 3656711,
             "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.165.jar",
-            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.165: arregla las canoas. Un cruce en canoa son DOS interfaces: el menu de fabricacion (grupo 416, Log/Dugout/Stable dugout/Waka) y luego el mapa de destinos de la estacion (grupo 952 Dougne, 953 Lumbridge). Antes solo se buscaba el texto Travel to ... dentro del mapa y nunca se leia la fabricacion, asi que toda canoa acababa en blocked reason=canoe-option-unavailable. Ahora se elige la canoa que permite el nivel de Woodcutting (y si esa fila no esta en pantalla, la inmediatamente inferior), se busca el destino por la etiqueta corta que imprime el mapa (The Clock Tower vs Clocktower, Wilderness Pond vs Wilderness) y entre las dos fases se esperan hasta 12 ticks en vez de cancelar la ruta. Se mantiene 1.35.164: fuera el ajuste Stop other walkers; 1.35.163: run automatico y pocion de stamina/energia; 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
+            "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.165: arregla las canoas. Un cruce en canoa son DOS interfaces: el menu de fabricacion (grupo 416, Log/Dugout/Stable dugout/Waka) y luego el mapa de destinos de la estacion (grupo 952 Dougne, 953 Lumbridge). Antes solo se buscaba el texto Travel to ... dentro del mapa y nunca se leia la fabricacion, asi que toda canoa acababa en blocked reason=canoe-option-unavailable. Ahora se elige la canoa que permite el nivel de Woodcutting (y si esa fila no esta en pantalla, la inmediatamente inferior), se busca el destino por la etiqueta corta que imprime el mapa (The Clock Tower vs Clocktower, Wilderness Pond vs Wilderness) y entre las dos fases se esperan hasta 12 ticks en vez de cancelar la ruta, y durante el hueco en que una interfaz se cierra y la otra aun no ha abierto no se vuelve a clicar la estacion sino que se espera. Se mantiene 1.35.164: fuera el ajuste Stop other walkers; 1.35.163: run automatico y pocion de stamina/energia; 1.35.162: menu sin ClassCastException, minimapa resizable y raton natural."
         },
         {
             "id": "walkerdiag",
