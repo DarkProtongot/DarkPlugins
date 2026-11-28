@@ -13,12 +13,12 @@
         },
         {
             "id": "efficientwalker",
-            "name": "efficientwalker-1.35.158.jar",
-            "version": "1.35.158",
-            "sha256": "278ff884e4b3dd0bc69853d9c280526a7142b6ea7691e5ba85a9ad7311833375",
-            "size": 3655234,
-            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.158.jar",
-            "description": "EfficientWalker: walker por rutas largas para RuneLite puro 1.13.8. 1.35.158: port a API pura; teleports corregidos (availableTeleportsMatch replica filtros de minijuegos/escort; null-guard en bankItem.getNote); hacha por ID; fastutil embebido (jar autocontenido)."
+            "name": "efficientwalker-1.35.159.jar",
+            "version": "1.35.159",
+            "sha256": "5dd8acffe2ef89caeaf92d7487cd03237782dc353658ca6b8e09c8a280f48ee4",
+            "size": 3674376,
+            "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.159.jar",
+            "description": "EfficientWalker: walker por rutas largas para RuneLite puro 1.13.8. 1.35.159: raton arreglado. Cede el raton al humano (arbitro real, InputArbiter/PointerState/InputLoop/AwtEmitter/CanvasInputListener portados de Microbot) y pulsa con hold real de 55-140 ms en vez de press+release en el mismo ms. Teleports corregidos, hacha por ID, fastutil embebido."
         }
     ]
 }
