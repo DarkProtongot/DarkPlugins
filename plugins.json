@@ -9,7 +9,8 @@
       "sha256": "42940dbf937aa1a2819cf653d589c13caae02b284491e3bda2cd93eb9230ba5d",
       "size": 11412,
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/dialog-qol-1.0.0.jar",
-      "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro."
+      "description": "DialogQoL para RuneLite: continuar dialogos, teclas de dialogo y registro.",
+      "pack": "CORE"
     },
     {
       "id": "efficientwalker",
@@ -18,7 +19,8 @@
       "sha256": "504932571846434f9d83ade5cef51717478e0d8da04f1264d3b6323f4a962285",
       "size": 3662902,
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.175.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.175 arregla los pasos de inventario del Quest Helper: beber pociones y combinar objetos no se ejecutaban porque el despacho solo reconocia pasos de PNJ y de objeto. Un paso con coordenada pero sin PNJ ni objeto acababa en 'punto alcanzado' y esperaba para siempre. Ahora se enrutan a la accion de inventario y hay un limite de espera si el juego rechaza la accion. Tambien conserva el diagnostico de la 1.35.174: getFailureDetail, getBlockedDestination y getNavigationPhase."
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.175 arregla los pasos de inventario del Quest Helper: beber pociones y combinar objetos no se ejecutaban porque el despacho solo reconocia pasos de PNJ y de objeto. Un paso con coordenada pero sin PNJ ni objeto acababa en 'punto alcanzado' y esperaba para siempre. Ahora se enrutan a la accion de inventario y hay un limite de espera si el juego rechaza la accion. Tambien conserva el diagnostico de la 1.35.174: getFailureDetail, getBlockedDestination y getNavigationPhase.",
+      "pack": "CORE"
     },
     {
       "id": "walkerdiag",
@@ -27,7 +29,8 @@
       "sha256": "2fb0c61eba6517e541a9ad914e0a5f9c9fe38c9dc939b7bc93185cbb724e167c",
       "size": 33184,
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.20.jar",
-      "description": "WalkerDiag 1.20 detecta la clase de fallo que se le escapaba: el bloqueo del walker. Sus 11 detectores miraban senales geometricas (parado, muros, vaiven), pero un paseo que termina en BLOCKED no deja senal: el walker hace clear(), no hay destino, ni orden, ni movimiento, y parece un paseo terminado. Ahora sondea el estado y registra BLOQUEO con el motivo crudo, el destino perdido, la fase, el texto del juego y el ultimo aviso, con supresion de repeticiones y contadores en el resumen. Compatible con walkers viejos: sin los accesores nuevos marca 'sin-detalle' y sigue funcionando."
+      "description": "WalkerDiag 1.20 detecta la clase de fallo que se le escapaba: el bloqueo del walker. Sus 11 detectores miraban senales geometricas (parado, muros, vaiven), pero un paseo que termina en BLOCKED no deja senal: el walker hace clear(), no hay destino, ni orden, ni movimiento, y parece un paseo terminado. Ahora sondea el estado y registra BLOQUEO con el motivo crudo, el destino perdido, la fase, el texto del juego y el ultimo aviso, con supresion de repeticiones y contadores en el resumen. Compatible con walkers viejos: sin los accesores nuevos marca 'sin-detalle' y sigue funcionando.",
+      "pack": "CORE"
     }
   ]
 }
