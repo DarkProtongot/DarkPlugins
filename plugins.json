@@ -14,12 +14,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.175.jar",
-      "version": "1.35.175",
-      "sha256": "504932571846434f9d83ade5cef51717478e0d8da04f1264d3b6323f4a962285",
-      "size": 3662902,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.175.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.175 arregla los pasos de inventario del Quest Helper: beber pociones y combinar objetos no se ejecutaban porque el despacho solo reconocia pasos de PNJ y de objeto. Un paso con coordenada pero sin PNJ ni objeto acababa en 'punto alcanzado' y esperaba para siempre. Ahora se enrutan a la accion de inventario y hay un limite de espera si el juego rechaza la accion. Tambien conserva el diagnostico de la 1.35.174: getFailureDetail, getBlockedDestination y getNavigationPhase.",
+      "name": "efficientwalker-1.35.176.jar",
+      "version": "1.35.176",
+      "sha256": "10cb749760e4af2123105c8dfff0f6cd34248daf885a0159aa290dad867a6475",
+      "size": 3662925,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.176.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.176 arregla los parones de alrededor de 7 segundos al caminar: los clics de minimapa a 30-39 tiles que el cliente rechazaba se reintentaban casi a la misma distancia, porque el alcance del reintento seguia siendo ilimitado durante los 3 primeros rechazos. El registro del cliente mostraba que los clics de 12 tiles siempre se aceptan y los de 30-39 siempre se rechazan, asi que ahora el alcance baja en cada rechazo (ilimitado, luego 12, 8 y 3) en vez de esperar al cuarto intento. El camino de mensaje de inalcanzabilidad del cliente tambien cuenta un solo rechazo, porque ya no hay reintentos gratis que saltarse. Medido sobre los parones del registro: de 9 a 3 ticks parado por paron. Conserva el arreglo de inventario y el diagnostico de la 1.35.175.",
       "pack": "CORE"
     },
     {
