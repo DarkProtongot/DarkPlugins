@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.171.jar",
-      "version": "1.35.171",
-      "sha256": "8308d9e916bcdfee75f0d7f03f925da4fad468b1bd6a2e2ce63423d2593af236",
-      "size": 3671387,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.171.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.171 arregla el clic de la canoa de raiz. Sintoma real reportado: clicaba la imagen de la canoa y no la construia. Causa: una canoa del menu 416 se dibuja como contenedor con el modelo encima; el clic fisico en el centro de los bounds cae sobre el modelo, que no tiene accion, y el cliente no hace nada. Ademas el texto puede venir traducido por el plugin OsrsTranslate, asi que buscar la palabra Make en ingles es fragil. Ahora se arma la entrada CC_OP con la accion real del widget y se suelta el clic encima, de modo que el cliente despacha la accion del widget aunque haya una imagen encima o el texto este traducido. Se mantiene la seleccion por texto Make con fallback a los hijos documentados 416.11 Waka 416.12 Stable dugout 416.18 Dugout 416.20 Log, sin devolver nunca un widget sin accion. Si el widget elegido no es el boton Make, el log imprime el arbol 416 completo con texto nombre acciones e indice. Incluye 1.35.170 estructura real de la interfaz 416."
+      "name": "efficientwalker-1.35.172.jar",
+      "version": "1.35.172",
+      "sha256": "f45a4d1fe0c6321e34309427798c9ce599fcb2a8e979f02a476c7725943dca0a",
+      "size": 3690977,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.172.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.172 arregla tres sintomas reportados. (1) Paron de mas de un minuto con el walker en ARRIVED: la llegada se daba por buena con cualquier casilla del anillo de aproximacion, que cubre toda la sala, asi que un viaje que terminaba a 200 casillas del objetivo se anunciaba como 'Reached the quest NPC' y nadie re-emitia la pierna siguiente. Ahora la llegada exige estar a 3 casillas del objetivo real y, si el paseo acaba antes, se re-emite la siguiente pierna al instante sin gastar el presupuesto de reintentos. (2) Bucle en puentes y viajes: un clic rechazado se reintentaba con el MISMO pixel, asi que el cliente lo ignoraba y parecia congelado hasta que el contador de rechazos cambiaba el alcance. Ahora, tras un rechazo, se elige una casilla distinta. (3) Clic de canoa en el mismo tick en que se abre el menu: se espera 2-4 ticks (variado con la variacion humana) para que la seleccion no sea instantanea. Mantiene el arreglo de la canoa de 1.35.171 (CC_OP con la accion real del widget) y la interfaz 416 de 1.35.170."
     },
     {
       "id": "walkerdiag",
