@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.168.jar",
-      "version": "1.35.168",
-      "sha256": "9ae5d7817c46a33ac423a226c10a7f596229814e01257fd31186902b55118277",
-      "size": 3688366,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.168.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.168 arregla el bug de canoas que dejaba al personaje mirando el menu sin clicar nunca. Causa raiz, confirmada contra el bytecode del Microbot original: (1) Rs2Widget.clickWidget armaba una entrada CC_OP con identifier = index<<16|id, que no es un indice de operacion sino un id empaquetado, asi que el cliente registraba el clic y lo IGNORABA; ahora hace clic fisico en el centro de widget.getBounds(), igual que el original, y solo usa una entrada CC_OP con identifier igual al indice de operacion cuando el widget no tiene area dibujable. (2) El menu de fabricacion, grupo 416, tiene etiquetas de texto tipo 'A Dugout.' que parecen filas pero no hacen nada: ahora solo se consideran clicables las filas con accion real y se mira getName(), 'Make Dugout canoe', como el original, en vez de solo el texto. (3) Los destinos del mapa, grupos 952 y 953, priorizan la fila clicable sobre la etiqueta. (4) Guardia anti-bucle: si la misma fila acepta 4 clics seguidos sin que la interfaz cambie, se replanifica en vez de repetir para siempre. Verificado: 1108 de 1108 clases resueltas, bytecode Java 11 en las 330 clases propias, tests de seleccion y de construccion de la entrada en verde. Se mantiene 1.35.167: auditoria contra el bytecode de Rs2Walker; manageRunEnergy con try/catch de debug, puerta de pociones del original, sin return con stamina activo, umbral de run mayor que 1000 estricto. 1.35.166: umbral de pocion por cuenta con seed. 1.35.165: canoas, dos interfaces, fabricacion 416 y destinos 952 y 953."
+      "name": "efficientwalker-1.35.169.jar",
+      "version": "1.35.169",
+      "sha256": "171071821b8cee6b350d4b1e535ac935fe292619115157e6933c3148ffb14bf8",
+      "size": 3670188,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.169.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.169 arregla las canoas de verdad: el clic ya llegaba al widget pero nunca construia la canoa, porque se elegia la etiqueta y no el boton. Causa raiz, confirmada contra el Microbot original, Rs2WalkerTransports.handleCanoe: la interfaz de fabricacion, grupo 416, imprime junto a cada boton una etiqueta de texto como 'A Dugout.' que parece una fila pero no hace nada; el codigo anterior elegia por palabra de nivel y se quedaba con la primera coincidencia, que era esa etiqueta, y ademas buscaba desde 416.0 en vez de 416.3. Ahora, igual que el original: se busca el boton por su texto literal 'Make Dugout canoe' dentro de 416.3, y solo se cae a canoas menores del nivel si esa no esta en pantalla. Verificado con el caso real del log: una etiqueta que incluso trae accion ya no le gana al boton. 1.35.168 arreglo el mecanismo del clic, con clic fisico en el centro de los bounds y guardia anti-bucle. Se mantiene 1.35.167: auditoria de stamina contra Rs2Walker. 1.35.166: umbral de pocion por cuenta. 1.35.165: canoas y dos interfaces, fabricacion 416 y destinos 952 y 953."
     },
     {
       "id": "walkerdiag",
