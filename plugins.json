@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.169.jar",
-      "version": "1.35.169",
-      "sha256": "171071821b8cee6b350d4b1e535ac935fe292619115157e6933c3148ffb14bf8",
-      "size": 3670188,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.169.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.169 arregla las canoas de verdad: el clic ya llegaba al widget pero nunca construia la canoa, porque se elegia la etiqueta y no el boton. Causa raiz, confirmada contra el Microbot original, Rs2WalkerTransports.handleCanoe: la interfaz de fabricacion, grupo 416, imprime junto a cada boton una etiqueta de texto como 'A Dugout.' que parece una fila pero no hace nada; el codigo anterior elegia por palabra de nivel y se quedaba con la primera coincidencia, que era esa etiqueta, y ademas buscaba desde 416.0 en vez de 416.3. Ahora, igual que el original: se busca el boton por su texto literal 'Make Dugout canoe' dentro de 416.3, y solo se cae a canoas menores del nivel si esa no esta en pantalla. Verificado con el caso real del log: una etiqueta que incluso trae accion ya no le gana al boton. 1.35.168 arreglo el mecanismo del clic, con clic fisico en el centro de los bounds y guardia anti-bucle. Se mantiene 1.35.167: auditoria de stamina contra Rs2Walker. 1.35.166: umbral de pocion por cuenta. 1.35.165: canoas y dos interfaces, fabricacion 416 y destinos 952 y 953."
+      "name": "efficientwalker-1.35.170.jar",
+      "version": "1.35.170",
+      "sha256": "87a4e36405185615fb2122d0445653da3ecdb59ebb3dd7f8db8be0d653f1f304",
+      "size": 3670905,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.170.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.170 ataca la causa real de las canoas. Se leyo la estructura de la interfaz 416 desde InterfaceID.Canoeing del propio cache en vez de adivinarla: la raiz es 416.0 y las canoas son hijos directos 416.11 Waka, 416.12 Stable dugout, 416.18 Dugout y 416.20 Log. Cada una dibuja una etiqueta de texto como 'A Dugout.' que no tiene accion, por eso antes se clicaba la etiqueta y el menu seguia abierto. Ahora se busca primero el widget cuya accion o nombre es 'Make <canoa> canoe' en todo el arbol, luego se acepta la accion con el texto sin espacios, y como ultimo recurso se usa el hijo documentado por nivel, pero JAMAS se devuelve un widget sin accion. Si aun asi no encuentra el boton, el log imprime el arbol 416 completo con texto, nombre y acciones de cada widget para no volver a adivinar. Incluye: 1.35.169 intento de busqueda por texto, 1.35.168 clic fisico en el centro de los bounds, 1.35.167 auditoria de stamina, 1.35.166 umbral de pocion por cuenta, 1.35.165 canoas y destinos 952 y 953. Sin llaves ni comillas en la descripcion."
     },
     {
       "id": "walkerdiag",
