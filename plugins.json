@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.170.jar",
-      "version": "1.35.170",
-      "sha256": "87a4e36405185615fb2122d0445653da3ecdb59ebb3dd7f8db8be0d653f1f304",
-      "size": 3670905,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.170.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.170 ataca la causa real de las canoas. Se leyo la estructura de la interfaz 416 desde InterfaceID.Canoeing del propio cache en vez de adivinarla: la raiz es 416.0 y las canoas son hijos directos 416.11 Waka, 416.12 Stable dugout, 416.18 Dugout y 416.20 Log. Cada una dibuja una etiqueta de texto como 'A Dugout.' que no tiene accion, por eso antes se clicaba la etiqueta y el menu seguia abierto. Ahora se busca primero el widget cuya accion o nombre es 'Make <canoa> canoe' en todo el arbol, luego se acepta la accion con el texto sin espacios, y como ultimo recurso se usa el hijo documentado por nivel, pero JAMAS se devuelve un widget sin accion. Si aun asi no encuentra el boton, el log imprime el arbol 416 completo con texto, nombre y acciones de cada widget para no volver a adivinar. Incluye: 1.35.169 intento de busqueda por texto, 1.35.168 clic fisico en el centro de los bounds, 1.35.167 auditoria de stamina, 1.35.166 umbral de pocion por cuenta, 1.35.165 canoas y destinos 952 y 953. Sin llaves ni comillas en la descripcion."
+      "name": "efficientwalker-1.35.171.jar",
+      "version": "1.35.171",
+      "sha256": "8308d9e916bcdfee75f0d7f03f925da4fad468b1bd6a2e2ce63423d2593af236",
+      "size": 3671387,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.171.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.171 arregla el clic de la canoa de raiz. Sintoma real reportado: clicaba la imagen de la canoa y no la construia. Causa: una canoa del menu 416 se dibuja como contenedor con el modelo encima; el clic fisico en el centro de los bounds cae sobre el modelo, que no tiene accion, y el cliente no hace nada. Ademas el texto puede venir traducido por el plugin OsrsTranslate, asi que buscar la palabra Make en ingles es fragil. Ahora se arma la entrada CC_OP con la accion real del widget y se suelta el clic encima, de modo que el cliente despacha la accion del widget aunque haya una imagen encima o el texto este traducido. Se mantiene la seleccion por texto Make con fallback a los hijos documentados 416.11 Waka 416.12 Stable dugout 416.18 Dugout 416.20 Log, sin devolver nunca un widget sin accion. Si el widget elegido no es el boton Make, el log imprime el arbol 416 completo con texto nombre acciones e indice. Incluye 1.35.170 estructura real de la interfaz 416."
     },
     {
       "id": "walkerdiag",
