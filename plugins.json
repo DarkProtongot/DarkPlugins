@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.174.jar",
-      "version": "1.35.174",
-      "sha256": "035c2deb88554c9ce6d805bd114c4c1d4ac015976ab845a0e878ebc1b3406024",
-      "size": 3662545,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.174.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.174 expone el diagnostico que faltaba: getFailureDetail() devuelve el motivo crudo del bloqueo (los ~35 motivos de block() solo llegaban al chat como una frase generica), getBlockedDestination() conserva el destino del paseo fallido (clear() lo borraba, asi que getDestination() era null justo cuando el paseo falla) y getNavigationPhase() distingue la pierna (:leg, :bank, :teleport, :transport) en vez de repetir el estado. Sin cambios de comportamiento al caminar."
+      "name": "efficientwalker-1.35.175.jar",
+      "version": "1.35.175",
+      "sha256": "504932571846434f9d83ade5cef51717478e0d8da04f1264d3b6323f4a962285",
+      "size": 3662902,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.175.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.175 arregla los pasos de inventario del Quest Helper: beber pociones y combinar objetos no se ejecutaban porque el despacho solo reconocia pasos de PNJ y de objeto. Un paso con coordenada pero sin PNJ ni objeto acababa en 'punto alcanzado' y esperaba para siempre. Ahora se enrutan a la accion de inventario y hay un limite de espera si el juego rechaza la accion. Tambien conserva el diagnostico de la 1.35.174: getFailureDetail, getBlockedDestination y getNavigationPhase."
     },
     {
       "id": "walkerdiag",
