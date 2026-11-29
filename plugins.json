@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.172.jar",
-      "version": "1.35.172",
-      "sha256": "f45a4d1fe0c6321e34309427798c9ce599fcb2a8e979f02a476c7725943dca0a",
-      "size": 3690977,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.172.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.172 arregla tres sintomas reportados. (1) Paron de mas de un minuto con el walker en ARRIVED: la llegada se daba por buena con cualquier casilla del anillo de aproximacion, que cubre toda la sala, asi que un viaje que terminaba a 200 casillas del objetivo se anunciaba como 'Reached the quest NPC' y nadie re-emitia la pierna siguiente. Ahora la llegada exige estar a 3 casillas del objetivo real y, si el paseo acaba antes, se re-emite la siguiente pierna al instante sin gastar el presupuesto de reintentos. (2) Bucle en puentes y viajes: un clic rechazado se reintentaba con el MISMO pixel, asi que el cliente lo ignoraba y parecia congelado hasta que el contador de rechazos cambiaba el alcance. Ahora, tras un rechazo, se elige una casilla distinta. (3) Clic de canoa en el mismo tick en que se abre el menu: se espera 2-4 ticks (variado con la variacion humana) para que la seleccion no sea instantanea. Mantiene el arreglo de la canoa de 1.35.171 (CC_OP con la accion real del widget) y la interfaz 416 de 1.35.170."
+      "name": "efficientwalker-1.35.173.jar",
+      "version": "1.35.173",
+      "sha256": "9c8f422372ce5c1b8f2d91e238ee43d2e85f67ab64d90d17899095c5231b04de",
+      "size": 3662144,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.173.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.173 quita los tirones de planificacion: se med\u00edan planes de 1060 a 1490 ms y el personaje se quedaba parado mientras se calculaban (latency request-to-first-click ms=1768). El coste estaba en la etapa de teleport, que buscaba rutas de teleport que luego perd\u00edan por goleada contra la caminata (costs baseline=28 frente a teleports=1296). Ahora, antes de buscar cada grupo de teleport, se calcula una cota inferior gratuita: su activacion mas la distancia recta desde el aterrizaje al destino, y los grupos que no pueden ganar ni con margen se descartan sin buscar. La cota es la misma que ya se usaba para los bancos (bankOnwardFloor). Para que sea segura, el grupo con el aterrizaje mas cercano se busca siempre, de modo que una canoa, planeador o barco que acorte la ruta real nunca queda sin ver. Medido con el plan real del log (destino 3197,3216, baseline 28): de 7 grupos de teleport se buscan 1 y se descartan 6, unos 1500 ms menos. Mantiene los arreglos de 1.35.172: llegada al objetivo con tolerancia de 3 casillas y reemision de la pierna siguiente, reintento de clic en otra casilla distinta tras un rechazo, y pausa de 2-4 ticks antes del clic de la canoa."
     },
     {
       "id": "walkerdiag",
