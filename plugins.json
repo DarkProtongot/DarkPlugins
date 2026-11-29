@@ -13,12 +13,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.167.jar",
-      "version": "1.35.167",
-      "sha256": "b2fbf07d2e4737d5576a2c2e712ee4a1ab7f164a2f35ccd04b67a02d338b597c",
-      "size": 3669420,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.167.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.167: auditoria linea a linea contra el bytecode de Rs2Walker. Cinco divergencias reales corregidas. (1) manageRunEnergy ahora va envuelto en try/catch que solo loguea a debug, como el original: antes una lectura rara del inventario abortaba el tick y el walk se quedaba clavado. (2) La puerta de dosis es la del original, hasItem(stamina potion|energy potion|super energy): una Energy mix suelta ya no se bebe nunca (Super energy mix si pasa, por el match por substring). (3) Con el buff de stamina activo ya no se hace return: se baja a pocion de energia normal, que es lo que hace useRestoreEnergyItem, asi que no se pierden dosis. (4) Umbral de run estricto, energia > 1000 y no >= 1000, igual que toggleRunEnergy. (5) running() usaba un 2000 huerfano del build anterior y el planificador creia que caminarias entre 10% y 20% de energia; ahora usa el umbral real. Se mantiene 1.35.166: umbral de pocion por cuenta con mix64(nombre)^installSeed (30% banda dura 12-24%, resto 35-55%, seed guardado), sin gastar pocion si quedan menos de 20 tiles, si el buff sigue activo (varbit 24) o si han pasado menos de 10 s. 1.35.165: arregla las canoas (dos interfaces: fabricacion grupo 416 y destinos 952/953)."
+      "name": "efficientwalker-1.35.168.jar",
+      "version": "1.35.168",
+      "sha256": "9ae5d7817c46a33ac423a226c10a7f596229814e01257fd31186902b55118277",
+      "size": 3688366,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.168.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.168 arregla el bug de canoas que dejaba al personaje mirando el menu sin clicar nunca. Causa raiz, confirmada contra el bytecode del Microbot original: (1) Rs2Widget.clickWidget armaba una entrada CC_OP con identifier = index<<16|id, que no es un indice de operacion sino un id empaquetado, asi que el cliente registraba el clic y lo IGNORABA; ahora hace clic fisico en el centro de widget.getBounds(), igual que el original, y solo usa una entrada CC_OP (con identifier = indice de operacion 1-based) cuando el widget no tiene area dibujable. (2) El menu de fabricacion (grupo 416) tiene etiquetas de texto tipo 'A Dugout.' que parecen filas pero no hacen nada: ahora solo se consideran clicables las filas con accion real y se mira getName() ('Make Dugout canoe'), como el original, en vez de solo el texto. (3) Los destinos del mapa (952/953) priorizan la fila clicable sobre la etiqueta. (4) Guardia anti-bucle: si la misma fila acepta 4 clics seguidos sin que la interfaz cambie, se replanifica en vez de repetir para siempre. Verificado: LINK_OK 1108/1108, majors {55:330, 52:778}, tests de seleccion y de construccion de la entrada en verde. Se mantiene 1.35.167: auditoria contra el bytecode de Rs2Walker; manageRunEnergy con try/catch de debug, puerta de pociones del original, sin return con stamina activo, umbral de run >1000 estricto. 1.35.166: umbral de pocion por cuenta con seed. 1.35.165: canoas, dos interfaces (fabricacion 416 y destinos 952/953)."
     },
     {
       "id": "walkerdiag",
