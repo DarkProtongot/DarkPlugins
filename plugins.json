@@ -393,14 +393,14 @@
    "size": 1425440
   },
   {
-   "id": "qolplugin-1-8-21",
-   "name": "QoLPlugin-1.8.21.jar",
-   "version": "1.8.21",
-   "sha256": "18618fb7b32a617f614b9e813f2ef44d20fdef01619a190270f21c9611802451",
-   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/QoLPlugin-1.8.21.jar",
+   "id": "qol-1.8.22",
+   "name": "QoLPlugin-1.8.22.jar",
+   "version": "1.8.22",
+   "sha256": "61e5aedcbfed0fe53ec8584b5d037e3b5f8651c0ce71ad3f6d7b82167a6779c8",
+   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/QoLPlugin-1.8.22.jar",
    "pack": "CORE",
    "description": "",
-   "size": 866855
+   "size": 867093
   },
   {
    "id": "salamanderplugin-1-1-1",
