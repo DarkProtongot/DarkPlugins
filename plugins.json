@@ -454,12 +454,12 @@
     },
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.179.jar",
-      "version": "1.35.179",
-      "sha256": "5ca592b4f1486d5221569877a468a94be240bb28a06d91d06ef32dd77d15a2f4",
-      "size": 3990095,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.179.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.179 arregla los IDs de las tablets de redireccion de casa, que estaban cruzados en la entrada manual del catalogo (Rimmington, Taverley, Pollnivneach, Hosidius, Rellekka, Aldarin, Brimhaven, Yanille, Trollheim, Prifddinas). Sintoma tipico: con tablet de Ardougne en inventario no la usaba, porque \"Taverley\" apuntaba al item 8011 (la tablet de Ardougne) con otro destino, y \"Aldarin\"/\"Prifddinas\" usaban 22328/22326, que son piezas de Justiciar. Ahora cada tablet usa su ID real y su destino correcto segun el catalogo teleportation_items, y dejan de duplicarse como rutas falsas (569 -> 560 teleports, 0 bogus). Conserva los arreglos 1.35.176/1.35.177/1.35.178 (parones, inventario, zoom, seguridad de clic).",
+      "name": "efficientwalker-1.35.180.jar",
+      "version": "1.35.180",
+      "sha256": "dad13b2d601dd8bfafc38bc40267b82af3bea976006a29ba4876541bdbd9ce90",
+      "size": 4509738,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.180.jar",
+      "description": "EfficientWalker para RuneLite puro 1.13.9. 1.35.180 arregla de raiz el NoClassDefFoundError 'Could not initialize class ...microbot.Microbot' que impedia arrancar el motor y por el que todos los plugins que usan Microbot quedaban muertos en esa sesion. Causa: el jar solo empaquetaba las clases del runtime que su codigo referencia en compilacion, y Microbot.<clinit> toca decenas mas (SpecialAttackConfigs, BlockingEventManager, api/*Cache, util/grandexchange/*, LoginManager, Rs2Walker...). Al cargarse en un loader aislado solo veia el cliente y fallaba. Ahora el jar incluye el runtime Microbot completo y byte-identico al mayoritario del catalogo, por lo que ya no se aisla y ve todo. 583 clases de runtime, 0 divergentes. Conserva el fix de IDs de tablets (560 teleports) y 1.35.176/177/178/179.",
       "pack": "CORE"
     },
     {
