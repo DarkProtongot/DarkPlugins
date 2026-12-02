@@ -454,12 +454,12 @@
   },
   {
    "id": "efficientwalker",
-   "name": "efficientwalker-1.35.177.jar",
-   "version": "1.35.177",
-   "sha256": "bb1cdcbfd4875816f1ded644d35ddec4e6b282fd13c17c272dcc089ef429431f",
-   "size": 4000418,
-   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.177.jar",
-   "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.177 arregla los parones de arranque al empezar a caminar: el bucle de candidatos de clic recorria la ruta de lejos a cerca y elegia el tile mas lejano, asi que desde parado el primer clic de minimapa caia a 30-39 tiles en linea recta, a veces detras de un muro; el cliente lo rechazaba y el walker esperaba 3 ticks antes del reintento corto. Ahora, solo cuando esta parado, el primer clic prefiere puntos de ruta a 16 tiles o menos del jugador, y si no hay ninguno cerca conserva los lejanos para no quedarse sin clic. Andando se mantienen los tramos largos. Conserva el presupuesto global de plan de 8 segundos y el arreglo de inventario.",
+   "name": "efficientwalker-1.35.178.jar",
+   "version": "1.35.178",
+   "sha256": "95667fd938d461076beabb70c998a2eccace531c7dc6c06f116132f84b3f2e93",
+   "size": 3983890,
+   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.178.jar",
+   "description": "EfficientWalker para RuneLite puro 1.13.8. 1.35.178 incorpora dos mejoras medidas del walker de referencia: (1) alcance de clic consciente del zoom: el primer clic de minimapa se limita a floor(80/zoom)-2 casillas (entre 5 y 18), en vez de un valor fijo, asi que con zoom cercano no se mandan clics de 16+ tiles que el cliente rechaza y con zoom lejano no se queda corto; soporta travesia de vallas/empalizadas alineando el clic con el lado transitable. (2) seguridad de clic de minimapa: si el tile de la ruta esta pegado a una valla o muro, el clic se desplaza al tile seguro del mismo lado de la ruta, evitando meterse en el recinto de al lado (observado al oeste del Ectofusco). Conserva los arreglos 1.35.176/1.35.177 (parones al arrancar, inventario, diagnostico).",
    "pack": "CORE"
   },
   {
