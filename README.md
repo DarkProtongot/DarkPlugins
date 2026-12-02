@@ -28,7 +28,7 @@ Para leer un repo privado el cliente usa la API de contenidos (`api.github.com`)
 
 ```
 plugins.json                 catalogo que lee la app
-efficientwalker-1.35.176.jar un plugin; hay 47 en total
+efficientwalker-1.35.180.jar un plugin; hay 47 en total
 ```
 
 ## Formato de `plugins.json`
@@ -40,11 +40,11 @@ efficientwalker-1.35.176.jar un plugin; hay 47 en total
   "plugins": [
     {
       "id": "efficientwalker",
-      "name": "efficientwalker-1.35.176.jar",
-      "version": "1.35.176",
-      "sha256": "<64 hex>",
-      "size": 3662925,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.176.jar",
+      "name": "efficientwalker-1.35.180.jar",
+      "version": "1.35.180",
+      "sha256": "dad13b2d601dd8bfafc38bc40267b82af3bea976006a29ba4876541bdbd9ce90",
+      "size": 4509738,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.180.jar",
       "description": "...",
       "pack": "CORE"
     }
@@ -63,8 +63,8 @@ Reglas que aplica el cliente:
 
 ## Publicar una version nueva
 
-1. Sube el jar nuevo (nombre con version, p. ej. `efficientwalker-1.35.177.jar`).
-2. Calcula el hash: `sha256sum efficientwalker-1.35.177.jar`.
+1. Sube el jar nuevo (nombre con version, p. ej. `efficientwalker-1.35.181.jar`).
+2. Calcula el hash: `sha256sum efficientwalker-1.35.181.jar`.
 3. Actualiza su entrada en `plugins.json` (name, version, sha256, size, url).
 4. Commit y push a `main`. La app lo coge en la siguiente ejecucion.
 
