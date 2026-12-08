@@ -176,11 +176,11 @@
       "id": "dropesterplugin-1-32",
       "name": "DroPesterPlugin-1.32.jar",
       "version": "1.32",
-      "sha256": "95868f314c8d0c5c85fb0449527b19e72680dc263a82035be5fd54703011b78b",
+      "sha256": "547787d9fe92c4c8b6ed483335d3a6e310c0334bd66a443c3e7a6046f273f673",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroPesterPlugin-1.32.jar",
       "pack": "CORE",
       "description": "",
-      "size": 329480
+      "size": 40894
     },
     {
       "id": "dropyramidplunderplugin-1-0-0",
