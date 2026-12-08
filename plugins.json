@@ -1,476 +1,476 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "plugins": [
-    {
-      "id": "magetrainingarenaplugin-1-1-11",
-      "name": "MageTrainingArenaPlugin-1.1.11.jar",
-      "version": "1.1.11",
-      "sha256": "f3dfb0010f9a24238af9eed37d9bdfde22b77866ade0497031943f9007a8b993",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MageTrainingArenaPlugin-1.1.11.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 780123
-    },
-    {
-      "id": "drofirecapeplugin-0-3-90",
-      "name": "DroFirecapePlugin-0.3.90.jar",
-      "version": "0.3.90",
-      "sha256": "b8debab0d47bc6b3b3a5ef8d095ceaff2c589345daf7b38faf3ad82b90283f9a",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroFirecapePlugin-0.3.90.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1520713
-    },
-    {
-      "id": "dropesterplugin-1-32",
-      "name": "DroPesterPlugin-1.32.jar",
-      "version": "1.32",
-      "sha256": "9c4baf9f2ec692984d4c78ba437a927779d37821bba70f3c44d01d8422d45fad",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroPesterPlugin-1.32.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 501073
-    },
-    {
-      "id": "dropyramidplunderplugin-1-0-0",
-      "name": "DroPyramidPlunderPlugin-1.0.0.jar",
-      "version": "1.0.0",
-      "sha256": "7d82ba71ceba2a839fb3839a5a8e7744b66309f470aa6e003bc942b7197959ef",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroPyramidPlunderPlugin-1.0.0.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 827606
-    },
-    {
-      "id": "drozulrahplugin-1-10-22",
-      "name": "DroZulrahPlugin-1.10.22.jar",
-      "version": "1.10.22",
-      "sha256": "4bf9e3071537c333900de35cecdd4bdf9e383d5f48b23c26f7f6b5cb34488c59",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroZulrahPlugin-1.10.22.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 3131993
-    },
-    {
-      "id": "barrowsplugin-2-5-29",
-      "name": "BarrowsPlugin-2.5.29.jar",
-      "version": "2.5.29",
-      "sha256": "beb563f229ee81cd27bfb2ecccbb7108ebd4200d3d3aede163194ecde41ff5c6",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BarrowsPlugin-2.5.29.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1469239
-    },
-    {
-      "id": "irkedmlmplugin-1-0-0",
-      "name": "IrkedMLMPlugin-1.0.0.jar",
-      "version": "1.0.0",
-      "sha256": "8ccff6051b94e814cca1ff5f961e050bf19c01bf237ec8c3dc81110293883cfa",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/IrkedMLMPlugin-1.0.0.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1163980
-    },
-    {
-      "id": "blessedwineplugin-1-1-0",
-      "name": "BlessedWinePlugin-1.1.0.jar",
-      "version": "1.1.0",
-      "sha256": "c0c6c5147eeb926083bf404754558066bea17640fc488eb9ae84f2e9fa7f703c",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BlessedWinePlugin-1.1.0.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 441371
-    },
-    {
-      "id": "nmzplugin-2-4-8",
-      "name": "NmzPlugin-2.4.8.jar",
-      "version": "2.4.8",
-      "sha256": "c0bccc56afcc6d20786035d5c70246694992a19c76b20bdf1ba2cb9c3ed9beaa",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/NmzPlugin-2.4.8.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 4235573
-    },
-    {
-      "id": "pestcontrolplugin-2-5-9",
-      "name": "PestControlPlugin-2.5.9.jar",
-      "version": "2.5.9",
-      "sha256": "f66cf89ed4c9766da55fb9e19c51e1eb6e2d8120985e6ed9b7a39af94769a677",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/PestControlPlugin-2.5.9.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1484564
-    },
-    {
-      "id": "msailingplugin-2-2-65",
-      "name": "MSailingPlugin-2.2.65.jar",
-      "version": "2.2.65",
-      "sha256": "574b269cf87dc067d3741fd611a3b1ea8ea1082170fdd5660db8b7a84007d121",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MSailingPlugin-2.2.65.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 885826
-    },
-    {
-      "id": "thievingplugin-2-2-1",
-      "name": "ThievingPlugin-2.2.1.jar",
-      "version": "2.2.1",
-      "sha256": "d4da9b423282cd3c6acc2401fae234a4e839af2286d96801728d9f21c725065a",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/ThievingPlugin-2.2.1.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 6669768
-    },
-    {
-      "id": "tithefarmingplugin-1-1-22",
-      "name": "TitheFarmingPlugin-1.1.22.jar",
-      "version": "1.1.22",
-      "sha256": "fd4819e3b82397ad9a1eee5730bab19357adbf64aec01bf3bdc0a0df6c4f6dd5",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/TitheFarmingPlugin-1.1.22.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1016470
-    },
-    {
-      "id": "tutorialislandplugin-1-3-20",
-      "name": "TutorialIslandPlugin-1.3.20.jar",
-      "version": "1.3.20",
-      "sha256": "839d4dd52304d66d6890285eff41be7f5b276a201b37040898f592dcb41d18c1",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/TutorialIslandPlugin-1.3.20.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1383305
-    },
-    {
-      "id": "autochompykillerplugin-1-0-6",
-      "name": "AutoChompyKillerPlugin-1.0.6.jar",
-      "version": "1.0.6",
-      "sha256": "c6fc5228fcc390c86a616b409d90483d211f62f5d7492882ef48a543f07ebb98",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoChompyKillerPlugin-1.0.6.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 602325
-    },
-    {
-      "id": "autoessenceminingplugin-1-0-6",
-      "name": "AutoEssenceMiningPlugin-1.0.6.jar",
-      "version": "1.0.6",
-      "sha256": "219e12d4d62d871353a37acb25b945e466ad4bdf5350a5bd60f6dfd71f624647",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoEssenceMiningPlugin-1.0.6.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 666222
-    },
-    {
-      "id": "autofishingplugin-1-0-18",
-      "name": "AutoFishingPlugin-1.0.18.jar",
-      "version": "1.0.18",
-      "sha256": "44afbb31ff09fe53999b802a6de3895c6bba00fdf2f72739a4d420f585ad2470",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoFishingPlugin-1.0.18.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 770507
-    },
-    {
-      "id": "mke-wintertodtplugin-2-2-8",
-      "name": "MKE_WintertodtPlugin-2.2.8.jar",
-      "version": "2.2.8",
-      "sha256": "88c7db43c23ccdc286f40a7fd52177c174ecae96818ab653e34f72d679e44a40",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MKE_WintertodtPlugin-2.2.8.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 2068570
-    },
-    {
-      "id": "barbarianvillagefisherplugin-1-0-2",
-      "name": "BarbarianVillageFisherPlugin-1.0.2.jar",
-      "version": "1.0.2",
-      "sha256": "ff8271acceb405aa7dd576c0b0c451e85076071e83b4b86a8e32cb292a81168d",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BarbarianVillageFisherPlugin-1.0.2.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1670039
-    },
-    {
-      "id": "gecookerplugin-1-0-2",
-      "name": "GECookerPlugin-1.0.2.jar",
-      "version": "1.0.2",
-      "sha256": "017f664f4e7905382b8a39e7cd34ea909f6a6c9c98a9240fc91dd4596b705e6a",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GECookerPlugin-1.0.2.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1463898
-    },
-    {
-      "id": "gefiremakerplugin-1-0-3",
-      "name": "GEFiremakerPlugin-1.0.3.jar",
-      "version": "1.0.3",
-      "sha256": "2349130c61a0dddf3528bceda5c20f4e0adb456d7fca5e4ffed3fa060e0e3a27",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GEFiremakerPlugin-1.0.3.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 1795610
-    },
-    {
-      "id": "cgprepplugin-1-8-6",
-      "name": "CgPrepPlugin-1.8.6.jar",
-      "version": "1.8.6",
-      "sha256": "60551076157f5fc33e9e548878fb5204031798ef6b22a08bba589ea414de074d",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/CgPrepPlugin-1.8.6.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 973100
-    },
-    {
-      "id": "wildernessagilityplugin-1-6-6",
-      "name": "WildernessAgilityPlugin-1.6.6.jar",
-      "version": "1.6.6",
-      "sha256": "7b856bce696a601e211dea67819422c2a4bf11805ee843cdfa935e1a0e1b5270",
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/WildernessAgilityPlugin-1.6.6.jar",
-      "pack": "CORE",
-      "description": "",
-      "size": 6168449
-    },
     {
       "id": "aiomagicplugin-1-2-10",
       "name": "AIOMagicPlugin-1.2.10.jar",
       "version": "1.2.10",
-      "sha256": "bf34a743508ff00e6c74b45f4e34d909b38d849951b387ee46a1164dd359f76e",
+      "sha256": "31a44f1bf55228fcb7f21edf6c1f9b30092b9f9b3b1a2136b4a615d783d31d28",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AIOMagicPlugin-1.2.10.jar",
       "pack": "CORE",
       "description": "",
-      "size": 1536283
+      "size": 1513359
     },
     {
       "id": "arrowplugin-1-0-1",
       "name": "ArrowPlugin-1.0.1.jar",
       "version": "1.0.1",
-      "sha256": "55ae5a1dc864faf947d3e688f7a72dfe358e0ac2649a9a3724fd5721c9b9e0b6",
+      "sha256": "57cb7dee58b50d5f83662a6319f1756213512842d0d095e57b7215592d419524",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/ArrowPlugin-1.0.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 679449
+      "size": 657765
+    },
+    {
+      "id": "autochompykillerplugin-1-0-6",
+      "name": "AutoChompyKillerPlugin-1.0.6.jar",
+      "version": "1.0.6",
+      "sha256": "b9f59a8e0a247da2151551c36ce9952a45eda43f848663d14558bca6ae6fd9f1",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoChompyKillerPlugin-1.0.6.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 580636
     },
     {
       "id": "autocookingplugin-1-1-9",
       "name": "AutoCookingPlugin-1.1.9.jar",
       "version": "1.1.9",
-      "sha256": "a3c5fbeccb17d1916d399a7440050bc5d42388cec80addd4b8a159fb4737f007",
+      "sha256": "ad8ae9dedaec5fbd0d5a4df511c09b0b942bc991bb0b179d79097693e9a79b58",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoCookingPlugin-1.1.9.jar",
       "pack": "CORE",
       "description": "",
-      "size": 556890
+      "size": 541826
+    },
+    {
+      "id": "autoessenceminingplugin-1-0-6",
+      "name": "AutoEssenceMiningPlugin-1.0.6.jar",
+      "version": "1.0.6",
+      "sha256": "7ee62d66cdf47ee432e60cffd12195f6e7ff556324bccd153ad1a45262f3469d",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoEssenceMiningPlugin-1.0.6.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 643378
+    },
+    {
+      "id": "autofishingplugin-1-0-18",
+      "name": "AutoFishingPlugin-1.0.18.jar",
+      "version": "1.0.18",
+      "sha256": "c105b91c481c8c707e673f49ec96a8ec278fb2da2d6894866bffc25fe90ede09",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoFishingPlugin-1.0.18.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 868482
     },
     {
       "id": "autowoodcuttingplugin-1-8-17",
       "name": "AutoWoodcuttingPlugin-1.8.17.jar",
       "version": "1.8.17",
-      "sha256": "ab6fdd994664b51c4d8ce08764d4d0b05c2f52d474e90734e6ae72dd44bc4b48",
+      "sha256": "6e97214ae73df4e8f975389fa378d0928f888c2a65972cfa8c34146a684c2670",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/AutoWoodcuttingPlugin-1.8.17.jar",
       "pack": "CORE",
       "description": "",
-      "size": 723459
+      "size": 722365
     },
     {
       "id": "barbarianfishingplugin-1-2-1",
       "name": "BarbarianFishingPlugin-1.2.1.jar",
       "version": "1.2.1",
-      "sha256": "a1f60cb79439677a8a7def2e6a36305429903f6d962cb82ad6109e917b73dbff",
+      "sha256": "f8815164fb02471dbfff372766a55d5249af9f648c577deb3990e05758d7157f",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BarbarianFishingPlugin-1.2.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 560459
+      "size": 537614
+    },
+    {
+      "id": "barbarianvillagefisherplugin-1-0-2",
+      "name": "BarbarianVillageFisherPlugin-1.0.2.jar",
+      "version": "1.0.2",
+      "sha256": "af1f34f62900ec3b2381fe9deade456ff7e44d0e8f71a6d37f159b75b7756b22",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BarbarianVillageFisherPlugin-1.0.2.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1648584
+    },
+    {
+      "id": "barrowsplugin-2-5-29",
+      "name": "BarrowsPlugin-2.5.29.jar",
+      "version": "2.5.29",
+      "sha256": "944dd69abae58ce9c89b0cf4355911f61107c78da433471e1a400acd309655be",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BarrowsPlugin-2.5.29.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1664810
     },
     {
       "id": "blastoisefurnaceplugin-1-2-8",
       "name": "BlastoiseFurnacePlugin-1.2.8.jar",
       "version": "1.2.8",
-      "sha256": "70617d3127479dc184a206b311dbf005284abac9a91c3dcb4fe8e153e507126c",
+      "sha256": "1dfb91222a3f6e4dd0a39d9ab909e658e96df1814fd1db0a9fe92ae5173a4637",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BlastoiseFurnacePlugin-1.2.8.jar",
       "pack": "CORE",
       "description": "",
-      "size": 569711
+      "size": 620168
+    },
+    {
+      "id": "blessedwineplugin-1-1-0",
+      "name": "BlessedWinePlugin-1.1.0.jar",
+      "version": "1.1.0",
+      "sha256": "6f97718411bac31e278f45cced3f6de32ca6b8e990714932e6812a2cc64140d1",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/BlessedWinePlugin-1.1.0.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 419697
+    },
+    {
+      "id": "cgprepplugin-1-8-6",
+      "name": "CgPrepPlugin-1.8.6.jar",
+      "version": "1.8.6",
+      "sha256": "948d7e52bfc3e701b379b0dc4a80fbad7d2e5c95815786e914d74c046cdd8251",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/CgPrepPlugin-1.8.6.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1022169
     },
     {
       "id": "chaosaltarplugin-1-1-3",
       "name": "ChaosAltarPlugin-1.1.3.jar",
       "version": "1.1.3",
-      "sha256": "8975fa91c792c671a1fd0902d817365d5e6c15d3e1f54b27eb649400c7ae8da6",
+      "sha256": "b0b28338f95265f20006bd3ca7d0d68ade139cc2f4d7f73bcff00899cd60326d",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/ChaosAltarPlugin-1.1.3.jar",
       "pack": "CORE",
       "description": "",
-      "size": 580539
+      "size": 557636
     },
     {
       "id": "constructionplugin-1-3-5",
       "name": "ConstructionPlugin-1.3.5.jar",
       "version": "1.3.5",
-      "sha256": "fed58c33e6115e7a3aab60a0d568ae8db70c2e03744338ddef83fb89d43aeb43",
+      "sha256": "5544f1280da33b4999ba4a96e27c66200e02e5b482c64c31821812a80f0e2519",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/ConstructionPlugin-1.3.5.jar",
       "pack": "CORE",
       "description": "",
-      "size": 2475874
+      "size": 2455562
     },
     {
       "id": "darkminingplugin-1-0-34",
       "name": "DarkMiningPlugin-1.0.34.jar",
       "version": "1.0.34",
-      "sha256": "f7fb4721e2d018ec82c7624123eefce87821a5d14a899ecaa30bc9727daa4198",
+      "sha256": "6875a06e42d531fb86247a6d4dc58b4f09d7f8d1f32f73c5f0fa9ec487afe32d",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DarkMiningPlugin-1.0.34.jar",
       "pack": "CORE",
       "description": "",
-      "size": 642590
+      "size": 619699
+    },
+    {
+      "id": "drofirecapeplugin-0-3-90",
+      "name": "DroFirecapePlugin-0.3.90.jar",
+      "version": "0.3.90",
+      "sha256": "5714b3627270e6604902024e10e47be2390c6b9894e07eefba84e3b43284ef45",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroFirecapePlugin-0.3.90.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1531115
+    },
+    {
+      "id": "dropesterplugin-1-32",
+      "name": "DroPesterPlugin-1.32.jar",
+      "version": "1.32",
+      "sha256": "170a5aebb1320626918bf68c91bb0f345976d464ac8e3b1ae3c81ba7b253068b",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroPesterPlugin-1.32.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 330730
+    },
+    {
+      "id": "dropyramidplunderplugin-1-0-0",
+      "name": "DroPyramidPlunderPlugin-1.0.0.jar",
+      "version": "1.0.0",
+      "sha256": "4ae7d2abddd314f72baa2d21e0f434b35f1fdf84a70744c068b032627e73a3a8",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroPyramidPlunderPlugin-1.0.0.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 900447
+    },
+    {
+      "id": "drozulrahplugin-1-10-22",
+      "name": "DroZulrahPlugin-1.10.22.jar",
+      "version": "1.10.22",
+      "sha256": "cd5d477b2ea072b5b9d3b0e90face17dee02502536f77dadd91d1c031bbcafc3",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/DroZulrahPlugin-1.10.22.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 3155512
+    },
+    {
+      "id": "efficientwalker",
+      "name": "efficientwalker-1.35.158.jar",
+      "version": "1.35.158",
+      "sha256": "ee8e150edc4ded62d439a18fbc257012dd34c289cf2e4061fb249bb3bf91a640",
+      "size": 2487233,
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.158.jar",
+      "pack": "CORE",
+      "description": "EfficientWalker 1.35.158 recompilado y reconstruido con el MOTOR DEL PORT: el jar ya no lleva su propia copia de Microbot, lleva las clases del runtime del port byte a byte (0 divergentes), cerradas por verificacion en loader aislado. Sustituye a 1.35.180, que traia 778 clases de RuneLite y 583 de runtime propias y competia con el motor del cliente. Conserva el fix de IDs de tablets y el soporte de Sailing/Canoes; walkerdiag sigue valiendo para diagnosticar."
     },
     {
       "id": "fourtifysagilityplugin-1-0-1",
       "name": "FourtifysAgilityPlugin-1.0.1.jar",
       "version": "1.0.1",
-      "sha256": "5be5b990618d06d78c5160d3aa90fc8c3a74e8e46c31894d5591f937757e7a88",
+      "sha256": "2029d089ee2ff332055ed990e849062ed3c3439299f9437a5a5ed80827e315c6",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/FourtifysAgilityPlugin-1.0.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 520331
+      "size": 497117
     },
     {
       "id": "fourtifysphosanisnightmareplugin-1-0-1",
       "name": "FourtifysPhosanisNightmarePlugin-1.0.1.jar",
       "version": "1.0.1",
-      "sha256": "e4e8b77865cd55eafbd3233b7ccffb9ff7b34608fd9b67516864f517237cc645",
+      "sha256": "dbc3794a3c13a651d1efb63bc51eb84a84082717f9ea480d25d384313b34394d",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/FourtifysPhosanisNightmarePlugin-1.0.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 654773
+      "size": 643159
     },
     {
       "id": "fourtifystormenteddemonsplugin-1-0-1",
       "name": "FourtifysTormentedDemonsPlugin-1.0.1.jar",
       "version": "1.0.1",
-      "sha256": "daa091db2fb4f06db4c11a85f0ce2e9323abfc32a68fd8b4a5d03bdafb74e075",
+      "sha256": "c3fce3f34a11a410099772b4e0a81e0223de26c5239e8844253c3007a1a08567",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/FourtifysTormentedDemonsPlugin-1.0.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 482152
+      "size": 457991
+    },
+    {
+      "id": "gecookerplugin-1-0-2",
+      "name": "GECookerPlugin-1.0.2.jar",
+      "version": "1.0.2",
+      "sha256": "4fca351b9900f3f9cba27ba730c4eabcf73268e506c11428f3cf5204aff6012e",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GECookerPlugin-1.0.2.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1442420
+    },
+    {
+      "id": "gefiremakerplugin-1-0-3",
+      "name": "GEFiremakerPlugin-1.0.3.jar",
+      "version": "1.0.3",
+      "sha256": "bca168ce2df05445f0bf645ad9dd8c528402f8d07a15dfff6b58b449b281d9ac",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GEFiremakerPlugin-1.0.3.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1774161
     },
     {
       "id": "gemcrabkillerplugin-1-0-7",
       "name": "GemCrabKillerPlugin-1.0.7.jar",
       "version": "1.0.7",
-      "sha256": "7cecfed192303b8375882fa9b7eda5c999ce3fca47616f403036b7e40cc4851f",
+      "sha256": "498efdaf8675a013f9b1d72342fe7117d42a4d91f431dd970d537a70b1ba6733",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GemCrabKillerPlugin-1.0.7.jar",
       "pack": "CORE",
       "description": "",
-      "size": 1005877
+      "size": 1021970
     },
     {
       "id": "gotrplugin-1-5-17",
       "name": "GotrPlugin-1.5.17.jar",
       "version": "1.5.17",
-      "sha256": "7381bd62378bd893d07532a33a03d764a9ff4999304c71c24ded65c9284a425b",
+      "sha256": "d34852e237ff2c798803869b3daa04da490fc69d2839e3515c54950af14680ee",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/GotrPlugin-1.5.17.jar",
       "pack": "CORE",
       "description": "",
-      "size": 525283
+      "size": 517036
     },
     {
       "id": "housethievingplugin-1-1-3",
       "name": "HouseThievingPlugin-1.1.3.jar",
       "version": "1.1.3",
-      "sha256": "62f15a2b982012685e869c801d33087b9b803c6560da36ebf57eee50a159bdce",
+      "sha256": "44c571f8895c1b28cd9c4404e338df8bd462f64f11e3a7b412465a08f20a77d0",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/HouseThievingPlugin-1.1.3.jar",
       "pack": "CORE",
       "description": "",
-      "size": 858158
+      "size": 907276
+    },
+    {
+      "id": "irkedmlmplugin-1-0-0",
+      "name": "IrkedMLMPlugin-1.0.0.jar",
+      "version": "1.0.0",
+      "sha256": "7328dd5ed3b4d3f2c0e05fcd9436682611f06a2beddf535818cda9ebd2c9e5da",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/IrkedMLMPlugin-1.0.0.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1251558
+    },
+    {
+      "id": "magetrainingarenaplugin-1-1-11",
+      "name": "MageTrainingArenaPlugin-1.1.11.jar",
+      "version": "1.1.11",
+      "sha256": "123ed877a261db09f442fa5d8b0dd1ea44784f5b43f2626075acc96d6283379a",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MageTrainingArenaPlugin-1.1.11.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 758896
+    },
+    {
+      "id": "mke-wintertodtplugin-2-2-8",
+      "name": "MKE_WintertodtPlugin-2.2.8.jar",
+      "version": "2.2.8",
+      "sha256": "61c2b687b73a44dffb645d919cb94e996421ad148c39529410454bcf08048da5",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MKE_WintertodtPlugin-2.2.8.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 2133837
     },
     {
       "id": "moonsofperilplugin-1-0-13",
       "name": "MoonsOfPerilPlugin-1.0.13.jar",
       "version": "1.0.13",
-      "sha256": "2fc6fe3ee7f5d3569b1f9cfecf26e0cd9b800d418cde4a964382f868e462294b",
+      "sha256": "9e350a280851d7e681e120ec4a0d218fb731672bcc1a4e179c67853a76ce11c5",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MoonsOfPerilPlugin-1.0.13.jar",
       "pack": "CORE",
       "description": "",
-      "size": 1426779
+      "size": 1444525
+    },
+    {
+      "id": "msailingplugin-2-2-65",
+      "name": "MSailingPlugin-2.2.65.jar",
+      "version": "2.2.65",
+      "sha256": "b5d2a7c7deb9a62a4e5ba56ff1fa39a32966c4105e5ae888b05835ddcbead814",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/MSailingPlugin-2.2.65.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 862777
+    },
+    {
+      "id": "nmzplugin-2-4-8",
+      "name": "NmzPlugin-2.4.8.jar",
+      "version": "2.4.8",
+      "sha256": "711d8aa0f3d05e61b19c7548718a7f7dbc50cc60ecb15df41deaa9a9f49ffe7a",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/NmzPlugin-2.4.8.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 4241545
+    },
+    {
+      "id": "pestcontrolplugin-2-5-9",
+      "name": "PestControlPlugin-2.5.9.jar",
+      "version": "2.5.9",
+      "sha256": "01aff7321ac9e931a5a5b02ef5ffe174c388f57f16de64ab8d51062e3979d34c",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/PestControlPlugin-2.5.9.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1461272
     },
     {
       "id": "qol-1.8.22",
       "name": "QoLPlugin-1.8.22.jar",
       "version": "1.8.22",
-      "sha256": "89c2876f92ad6973db11532c5d88c20a20545c81ee1b73b88c8b9b243256374f",
+      "sha256": "fce7b59123c169edd13fc13984cc5f8985314a1f936b1aad588c5d5a4c601302",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/QoLPlugin-1.8.22.jar",
       "pack": "CORE",
       "description": "",
-      "size": 868432
+      "size": 1780904
     },
     {
       "id": "salamanderplugin-1-1-1",
       "name": "SalamanderPlugin-1.1.1.jar",
       "version": "1.1.1",
-      "sha256": "0badfd5d7080b84c8091e26f98100cb15e94749f95f0d500e63182120e02fbcb",
+      "sha256": "92817ce4db81651acd718099ff1889aeafb1b3b8f9415e6b9a6133f49c36aad5",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/SalamanderPlugin-1.1.1.jar",
       "pack": "CORE",
       "description": "",
-      "size": 508537
+      "size": 493361
     },
     {
       "id": "sandcrabplugin-1-5-10",
       "name": "SandCrabPlugin-1.5.10.jar",
       "version": "1.5.10",
-      "sha256": "45f9126968a71ede686f8fce32a4f4c9639cd244f4d0b710d6a2baa984123e67",
+      "sha256": "aa01eba6120d73cf118fd1ffbd151bd81e9ee6af110a476bba8aceb8fcb8ba1f",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/SandCrabPlugin-1.5.10.jar",
       "pack": "CORE",
       "description": "",
-      "size": 648478
+      "size": 650574
     },
     {
       "id": "stallthievingplugin-1-0-2",
       "name": "StallThievingPlugin-1.0.2.jar",
       "version": "1.0.2",
-      "sha256": "9b2a17f290f54a100fc1844538106e6e90eff4245ba4c7e77b5885c669c8216e",
+      "sha256": "b673361145361a509e225c368efdb9f5456cb7aff2a2cff7118ee8f67df386c1",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/StallThievingPlugin-1.0.2.jar",
       "pack": "CORE",
       "description": "",
-      "size": 377242
+      "size": 364857
     },
     {
       "id": "summergardenplugin-1-0-5",
       "name": "SummerGardenPlugin-1.0.5.jar",
       "version": "1.0.5",
-      "sha256": "387ed40a1e08626d0804df4323b3a1a0e327b7906ccf2c73d828c7aa499dee70",
+      "sha256": "363ebc4d2a99796602309bcbdaebead18f45654dbf94af3d287c479e775a3a50",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/SummerGardenPlugin-1.0.5.jar",
       "pack": "CORE",
       "description": "",
-      "size": 376291
+      "size": 354602
     },
     {
       "id": "temporossplugin-2-24-10",
       "name": "TemporossPlugin-2.24.10.jar",
       "version": "2.24.10",
-      "sha256": "e612e8090b6bf00e57d72402d6e04d770b6f50eba8dc0ae8e4ff2aeebf8f647b",
+      "sha256": "132ff1330b03c5e4f1c5e6db8bff31f83457b30e9e779d6af0872ce9eee64250",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/TemporossPlugin-2.24.10.jar",
       "pack": "CORE",
       "description": "",
-      "size": 548566
+      "size": 607197
     },
     {
-      "id": "efficientwalker",
-      "name": "efficientwalker-1.35.180.jar",
-      "version": "1.35.180",
-      "sha256": "5cefcef369962330f68d463b7edf8e83ff5baee6ff0c00d490aa45211e4a7ccb",
-      "size": 4511077,
-      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.180.jar",
-      "description": "EfficientWalker para RuneLite puro 1.13.9. 1.35.180 arregla de raiz el NoClassDefFoundError 'Could not initialize class ...microbot.Microbot' que impedia arrancar el motor y por el que todos los plugins que usan Microbot quedaban muertos en esa sesion. Causa: el jar solo empaquetaba las clases del runtime que su codigo referencia en compilacion, y Microbot.<clinit> toca decenas mas (SpecialAttackConfigs, BlockingEventManager, api/*Cache, util/grandexchange/*, LoginManager, Rs2Walker...). Al cargarse en un loader aislado solo veia el cliente y fallaba. Ahora el jar incluye el runtime Microbot completo y byte-identico al mayoritario del catalogo, por lo que ya no se aisla y ve todo. 583 clases de runtime, 0 divergentes. Conserva el fix de IDs de tablets (560 teleports) y 1.35.176/177/178/179.",
-      "pack": "CORE"
+      "id": "thievingplugin-2-2-1",
+      "name": "ThievingPlugin-2.2.1.jar",
+      "version": "2.2.1",
+      "sha256": "dec939b64fb61362b7792c2377ad2ae8f5edd9f3830ec0189348a2494530e5c7",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/ThievingPlugin-2.2.1.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 6649949
+    },
+    {
+      "id": "tithefarmingplugin-1-1-22",
+      "name": "TitheFarmingPlugin-1.1.22.jar",
+      "version": "1.1.22",
+      "sha256": "b28aea8498ec58413cf32d503a4f2391c10a9b3967c6f75f9817ce2cdfe40740",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/TitheFarmingPlugin-1.1.22.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1066874
+    },
+    {
+      "id": "tutorialislandplugin-1-3-20",
+      "name": "TutorialIslandPlugin-1.3.20.jar",
+      "version": "1.3.20",
+      "sha256": "19994fe8fdc12fb41259b8c9b72f5ddd07d9cc28ba3d43213d3d44dc9eb7aff5",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/TutorialIslandPlugin-1.3.20.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 1366823
     },
     {
       "id": "walkerdiag-1.20",
       "name": "walkerdiag-1.20.jar",
       "version": "1.20",
-      "sha256": "19466c34e5abc7dea150c80b7ca711b9082378e59f5a4f29fd84652acd08165d",
+      "sha256": "d616b2679a0a931397545dd793959960d53de574bf83241aa3ded1ee576e1751",
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/walkerdiag-1.20.jar",
       "pack": "CORE",
       "description": "",
-      "size": 43315
+      "size": 363553
+    },
+    {
+      "id": "wildernessagilityplugin-1-6-6",
+      "name": "WildernessAgilityPlugin-1.6.6.jar",
+      "version": "1.6.6",
+      "sha256": "7cc6b752cd16584bab8b22a3e7e89f1fa0bd133fae5caeb9dd446cb3974910f9",
+      "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/WildernessAgilityPlugin-1.6.6.jar",
+      "pack": "CORE",
+      "description": "",
+      "size": 6066255
     }
   ]
 }
