@@ -66,28 +66,26 @@ Reglas que aplica el cliente:
 DarkSideloader carga cada jar en un loader aislado cuyo padre es el cliente. El cliente es RuneLite
 puro: **no trae Microbot**. Por eso cada jar tiene que llevar el motor dentro.
 
-Hasta ahora cada jar llevaba su propia copia de Microbot, la de la version con la que se compilo ese
-plugin. Eso dejaba dos motores distintos conviviendo (el del cliente y el del jar) y era el origen de
-los `NoClassDefFoundError ... microbot.Microbot` y de las diferencias de comportamiento entre
-plugins.
-
-Ahora **todos los jars llevan el mismo motor: el del runtime del port**, copiado byte a byte. No se
-recompilo ningun plugin: se sustituyo la copia vieja del motor por la del port y se cerro el conjunto
-de clases que ese motor necesita.
+Cada jar se **recompila desde el codigo fuente** (`recuperado/<plugin>/src`) contra el runtime del
+port con `javac --release 11`, y se empaqueta con ese mismo motor copiado byte a byte. No queda
+bytecode del proveedor: todo el contenido del jar sale del codigo del port.
 
 Como se comprueba (`build/tools/`):
 
 - `enginecheck.py`: resuelve cada referencia (clase, campo y metodo) del codigo propio del plugin
   contra el motor del port. Los 47 jars dan `clases_fuera=0 miembros_fuera=0`.
-- `engine_bundle.py`: reconstruye el jar con el motor del port, cierra el conjunto de clases por
+- `recompile_all.py`: compila las fuentes de cada plugin, cierra el conjunto de clases del motor por
   grafos de referencia y **verifica cargando el jar en un loader aislado** que solo ve el cliente
-  (`IsolatedCheck`). Los 48 jars dan `FAIL=0`.
+  (`IsolatedCheck`). Los 47 jars dan `FAIL=0`.
+- Cifras de la ultima pasada: **1341 clases propias recompiladas** (todas byte a byte iguales a la
+  salida de `javac`) y **10772 clases de motor** identicas al runtime. Todas en version 55 (Java 11).
 - Divergencia: ninguna clase de motor difiere entre jars ni respecto al runtime (`0 divergentes`).
 
-Para rehacerlo tras cambiar el runtime del port:
+Para rehacerlo tras cambiar el runtime del port o tocar las fuentes:
 
 ```
-python3 build/tools/engine_bundle.py DarkPlugins/*.jar
+python3 build/tools/recompile_all.py            # los 47 jars
+python3 build/tools/recompile_all.py MiPlugin-1.0.0.jar
 ```
 
 ## Publicar una version nueva
