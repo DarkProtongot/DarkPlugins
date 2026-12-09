@@ -204,13 +204,13 @@
   },
   {
    "id": "efficientwalker",
-   "name": "efficientwalker-1.35.159.jar",
-   "version": "1.35.159",
-   "sha256": "587d1d97b3c26e5ac5218b2463974e5a20c774d14545ac7d4011c06385248f1a",
-   "size": 4731919,
-   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.159.jar",
+   "name": "efficientwalker-1.35.160.jar",
+   "version": "1.35.160",
+   "sha256": "de23e7a269b777e421a544a79f04b3c9d06047bd105a6b4b1931afe7f6c3b1cc",
+   "size": 1805177,
+   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.160.jar",
    "pack": "CORE",
-   "description": "EfficientWalker 1.35.159: arregla el IllegalAccessError de PohPortal. El jar ahora incluye copias PUBLICAS de net/runelite/client/plugins/worldmap/TeleportLocationData y net/runelite/api/gameval/ObjectID1, que en el cliente son package-private, para que se definan en el mismo loader aislado que PohPortal. Mismo codigo de walker que 1.35.158 (fastutil 8.5 + ASM 9.6 embebidos, fix de tablets, Sailing/Canoes). Requiere cliente Microbot."
+   "description": "EfficientWalker 1.35.160: el jar ya NO embebe clases de Microbot. Las 143 clases de net/runelite/client/plugins/microbot/** que traian 158/159 eran de otra version y tapaban la API del cliente: Spell.getMagicAction() devolvia el MagicAction viejo (NoSuchMethodError en LocalTeleportCatalog.spellName) y PohPortal no veia TeleportLocationData (IllegalAccessError). Mismo codigo de walker, compilado contra Microbot 2.6.59 (217 clases, Java 11)."
   },
   {
    "id": "fourtifysagilityplugin-1-0-1",
