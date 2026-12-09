@@ -204,13 +204,13 @@
   },
   {
    "id": "efficientwalker",
-   "name": "efficientwalker-1.35.160.jar",
-   "version": "1.35.160",
-   "sha256": "de23e7a269b777e421a544a79f04b3c9d06047bd105a6b4b1931afe7f6c3b1cc",
-   "size": 1805177,
-   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.160.jar",
+   "name": "efficientwalker-1.35.163.jar",
+   "version": "1.35.163",
+   "sha256": "bef0e6afcb5edccbf524e3b8f8f75635a67421fdbd9da3fd9e1101bf6e79b361",
+   "size": 3450481,
+   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.163.jar",
    "pack": "CORE",
-   "description": "EfficientWalker 1.35.160: el jar ya NO embebe clases de Microbot. Las 143 clases de net/runelite/client/plugins/microbot/** que traian 158/159 eran de otra version y tapaban la API del cliente: Spell.getMagicAction() devolvia el MagicAction viejo (NoSuchMethodError en LocalTeleportCatalog.spellName) y PohPortal no veia TeleportLocationData (IllegalAccessError). Mismo codigo de walker, compilado contra Microbot 2.6.59 (217 clases, Java 11)."
+   "description": "EfficientWalker 1.35.163: compilado contra la MISMA API del motor que carga el cliente (fork 1.35.x: Spell.getMagicAction() -> microbot.util.magic.MagicAction). 158/159/160 se compilaron contra Microbot 2.6.59, cuyo Spell devuelve skillcalculator.skills.MagicAction: ese descriptor no existe en runtime y salta NoSuchMethodError. No embebe clases de Microbot (solo el cierre de fastutil/ASM que el loader no ve) y ya no referencia ConfigButton/ConfigInformation, ausentes en RuneLite 1.13.9. Verificado en loader aislado: 996 clases, 0 fallos de enlace y de carga, getMagicAction invocado sin error."
   },
   {
    "id": "fourtifysagilityplugin-1-0-1",
