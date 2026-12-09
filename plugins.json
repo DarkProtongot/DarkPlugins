@@ -206,8 +206,8 @@
    "id": "efficientwalker",
    "name": "efficientwalker-1.35.159.jar",
    "version": "1.35.159",
-   "sha256": "8b6238e1d93225a2b792b3baf791b3b11bc71c6eba53ce20fe203dec9c91f3b2",
-   "size": 4731877,
+   "sha256": "587d1d97b3c26e5ac5218b2463974e5a20c774d14545ac7d4011c06385248f1a",
+   "size": 4731919,
    "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.159.jar",
    "pack": "CORE",
    "description": "EfficientWalker 1.35.159: arregla el IllegalAccessError de PohPortal. El jar ahora incluye copias PUBLICAS de net/runelite/client/plugins/worldmap/TeleportLocationData y net/runelite/api/gameval/ObjectID1, que en el cliente son package-private, para que se definan en el mismo loader aislado que PohPortal. Mismo codigo de walker que 1.35.158 (fastutil 8.5 + ASM 9.6 embebidos, fix de tablets, Sailing/Canoes). Requiere cliente Microbot."
