@@ -206,11 +206,11 @@
       "id": "efficientwalker",
       "name": "efficientwalker-1.35.158.jar",
       "version": "1.35.158",
-      "sha256": "3bc512010841ccc353ffddcc45f621137965125fb3f540ed917c7e6e249813d4",
-      "size": 2499127,
+      "sha256": "7d32072568a89ee3352934248b024fb2186e893327ae31bc13b6127c52e15514",
+      "size": 4308516,
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.158.jar",
       "pack": "CORE",
-      "description": "EfficientWalker 1.35.158 recompilado y reconstruido con el MOTOR DEL PORT: el jar ya no lleva su propia copia de Microbot, lleva las clases del runtime del port byte a byte (0 divergentes), cerradas por verificacion en loader aislado. Sustituye a 1.35.180, que traia 778 clases de RuneLite y 583 de runtime propias y competia con el motor del cliente. Conserva el fix de IDs de tablets y el soporte de Sailing/Canoes; walkerdiag sigue valiendo para diagnosticar."
+      "description": "EfficientWalker 1.35.158 recompilado con el MOTOR DEL PORT (sin copia propia de Microbot) y con las dependencias que RuneLite no trae EMBEBIDAS en el jar: fastutil 8.5 (778 clases) y ASM 9.6 core+tree. DarkPluginLoader solo busca clases dentro del jar del plugin, por eso it/unimi/dsi/fastutil/longs/LongSet tiene que ir aqui dentro. Conserva el fix de IDs de tablets y el soporte de Sailing/Canoes; walkerdiag sigue valiendo para diagnosticar."
     },
     {
       "id": "fourtifysagilityplugin-1-0-1",
