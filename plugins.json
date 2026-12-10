@@ -206,8 +206,8 @@
       "id": "efficientwalker",
       "name": "efficientwalker-1.35.181.jar",
       "version": "1.35.181",
-      "sha256": "0709369b74979513b354d25bf4a87c405e40061d25fe8c2dd31ef901be4f472d",
-      "size": 1811098,
+      "sha256": "85d452dfc10bfecfb126304eddf8df4c64f8d25d853f141fc5dcb94d46c24b2d",
+      "size": 3450659,
       "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.181.jar",
       "pack": "CORE",
       "description": "EfficientWalker 1.35.163: compilado contra la MISMA API del motor que carga el cliente (fork 1.35.x: Spell.getMagicAction() -> microbot.util.magic.MagicAction). 158/159/160 se compilaron contra Microbot 2.6.59, cuyo Spell devuelve skillcalculator.skills.MagicAction: ese descriptor no existe en runtime y salta NoSuchMethodError. No embebe clases de Microbot (solo el cierre de fastutil/ASM que el loader no ve) y ya no referencia ConfigButton/ConfigInformation, ausentes en RuneLite 1.13.9. Verificado en loader aislado: 996 clases, 0 fallos de enlace y de carga, getMagicAction invocado sin error."
