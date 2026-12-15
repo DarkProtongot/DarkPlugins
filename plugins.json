@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-15T06:03:38Z",
  "plugins": [
   {
    "id": "aiomagicplugin-1-2-10",
@@ -203,14 +203,14 @@
    "size": 3170664
   },
   {
-   "id": "efficientwalker",
-   "name": "efficientwalker-1.35.185.jar",
-   "version": "1.35.185",
-   "sha256": "bb1eac9622a58b0ecb9f18f2056aaa94b81c7e74907e9209e6d954145b16c167",
-   "size": 3444085,
-   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.185.jar",
+   "id": "efficientwalker-1-35-186",
+   "name": "efficientwalker-1.35.186.jar",
+   "version": "1.35.186",
+   "sha256": "8a9bdc02e2196c1c26f296bcaf04d02609f53c3f4e9ae36ddbb1b9fecbfa5e79",
+   "url": "https://raw.githubusercontent.com/DarkProtongot/DarkPlugins/main/efficientwalker-1.35.186.jar",
    "pack": "CORE",
-   "description": "EfficientWalker 1.35.185: recompilado contra microbot-2.6.59 (MagicAction en skillcalculator.skills), clase DarkEfficientWalkerPlugin y fastutil embebido: el cliente NO trae it/unimi/dsi/fastutil, asi que el 183-lean falla con NoClassDefFoundError."
+   "description": "",
+   "size": 3490503
   },
   {
    "id": "fourtifysagilityplugin-1-0-1",
